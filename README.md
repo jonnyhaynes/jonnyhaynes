@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Christmas Wrapping](https://open.spotify.com/track/5nuDmbVFJAqUyxNr2mN0LX)** — The Waitresses
+> Last on the turntable: **[Something Magical](https://open.spotify.com/track/2683oae7hYvN154YDjfJ82)** — Daði Freyr
 <!-- now-playing:end -->
 
 ### Selected work
