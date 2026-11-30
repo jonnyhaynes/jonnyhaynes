@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Ballad of Me and My Friends](https://open.spotify.com/track/3WNRWjy9u93wnLaP031hoZ)** — Frank Turner
+> On the turntable: **[Love Ire & Song](https://open.spotify.com/track/5ezY7ZCtV76Lw1sFzbDmo8)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
