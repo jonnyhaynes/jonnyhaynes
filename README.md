@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[That's Not Entertainment](https://open.spotify.com/track/0t8nEy3ifgDHVGnWi7Szw2)** — The Lottery Winners
+> On the turntable: **[Choosin' Texas](https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN)** — Ella Langley
 <!-- now-playing:end -->
 
 ### Selected work
