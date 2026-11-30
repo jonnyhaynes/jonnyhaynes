@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Going Missing](https://open.spotify.com/track/0nNeUkRDA689VDlpR8QgEa)** — Maximo Park
+> On the turntable: **[Borne on the FM Waves of the Heart](https://open.spotify.com/track/2orAN5KHgeQ33bSdVKRwQE)** — Against Me!
 <!-- now-playing:end -->
 
 ### Selected work
