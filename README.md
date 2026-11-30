@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Substitute](https://open.spotify.com/track/7KA6bO1w1mIwYjbotehdNV)** — Frank Turner
+> On the turntable: **[Long Live the Queen](https://open.spotify.com/track/5Q6tblputiumWcGqxA7pXa)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
