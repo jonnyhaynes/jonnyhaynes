@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Sticks 'N' Stones](https://open.spotify.com/track/1khoSOxg6VHzvRlVkczrbl)** — Jamie T
+> On the turntable: **[Drunken Lullabies](https://open.spotify.com/track/2rohywFlqv6XMaohzqZVdP)** — Flogging Molly
 <!-- now-playing:end -->
 
 ### Selected work
