@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Books from Boxes](https://open.spotify.com/track/0rorguhPxwrGTp24FkPgXs)** — Maximo Park
+> Last on the turntable: **[Live Fast Die Old](https://open.spotify.com/track/3sECVbU0qA4dUJ0yLfYJrw)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
