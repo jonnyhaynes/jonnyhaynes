@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[There She Is](https://open.spotify.com/track/0aEHqdfXihqRpqXpWt9aCr)** — Frank Turner
+> On the turntable: **[I Was a Teenage Anarchist](https://open.spotify.com/track/5HhbHz7Z4HVPZQMDVNhXtM)** — Against Me!
 <!-- now-playing:end -->
 
 ### Selected work
