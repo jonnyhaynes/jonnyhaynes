@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[White Crosses](https://open.spotify.com/track/6CRjjxfPgEVoJgpd9WusRU)** — Against Me!
+> Last on the turntable: **[That's Not Entertainment](https://open.spotify.com/track/0t8nEy3ifgDHVGnWi7Szw2)** — The Lottery Winners
 <!-- now-playing:end -->
 
 ### Selected work
