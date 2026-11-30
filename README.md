@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Trouble on Oxford Street](https://open.spotify.com/track/5bmQSmoYXPjyXC2GGUUx7F)** — Skinny Lister
+> On the turntable: **[Going Missing](https://open.spotify.com/track/0nNeUkRDA689VDlpR8QgEa)** — Maximo Park
 <!-- now-playing:end -->
 
 ### Selected work
