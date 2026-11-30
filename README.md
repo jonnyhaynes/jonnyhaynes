@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Four Simple Words](https://open.spotify.com/track/6aW2iwJxBurjRMkbcKuSRi)** — Frank Turner
+> On the turntable: **[Substitute](https://open.spotify.com/track/7KA6bO1w1mIwYjbotehdNV)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
