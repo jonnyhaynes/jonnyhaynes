@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Just a Day](https://open.spotify.com/track/3SS7UkDyeCPKJ7ld24QbFP)** — Feeder
+> On the turntable: **[What's Left of the Flag](https://open.spotify.com/track/71HoMiicSH3bcn7lqwchE9)** — Flogging Molly
 <!-- now-playing:end -->
 
 ### Selected work
