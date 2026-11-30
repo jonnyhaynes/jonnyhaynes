@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Way I Tend To Be](https://open.spotify.com/track/33WV1lT63pq12t9jlyrxlW)** — Frank Turner
+> On the turntable: **[A Wave Across A Bay](https://open.spotify.com/track/5ootST1aWLOmjcLHIIQCeU)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
