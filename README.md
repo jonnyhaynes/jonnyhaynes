@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[No Thank You For The Music](https://open.spotify.com/track/20hYjfHvJpoUV0FJsZKSMO)** — Frank Turner
+> On the turntable: **[Glorious You](https://open.spotify.com/track/7JzMrH0oKO9OYc4OWtThbU)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
