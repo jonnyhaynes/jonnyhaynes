@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Was a Teenage Anarchist](https://open.spotify.com/track/5HhbHz7Z4HVPZQMDVNhXtM)** — Against Me!
+> On the turntable: **[Sticks 'N' Stones](https://open.spotify.com/track/1khoSOxg6VHzvRlVkczrbl)** — Jamie T
 <!-- now-playing:end -->
 
 ### Selected work
