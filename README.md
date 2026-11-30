@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Brave Face](https://open.spotify.com/track/1pxxPZdDJmfrPdL1bWFbg4)** — Frank Turner
+> On the turntable: **[A Beautiful Place](https://open.spotify.com/track/714SiDRLyrG9ZkTWcM6SUH)** — Beans on Toast
 <!-- now-playing:end -->
 
 ### Selected work
