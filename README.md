@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Josephine](https://open.spotify.com/track/1POSMvQ2TKVN0D7GwOgK0W)** — Frank Turner
+> On the turntable: **[Trouble on Oxford Street](https://open.spotify.com/track/5bmQSmoYXPjyXC2GGUUx7F)** — Skinny Lister
 <!-- now-playing:end -->
 
 ### Selected work
