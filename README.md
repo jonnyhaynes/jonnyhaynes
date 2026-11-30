@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Borne on the FM Waves of the Heart](https://open.spotify.com/track/2orAN5KHgeQ33bSdVKRwQE)** — Against Me!
+> On the turntable: **[Brave Face](https://open.spotify.com/track/1pxxPZdDJmfrPdL1bWFbg4)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
