@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Another Brick in the Wall, Pt. 1, 2, 3 - Pink Floyd Cover](https://open.spotify.com/track/5fBI2YzuyOVF0nkYjIGjJv)** — Korn
+> Last on the turntable: **[Got the Life](https://open.spotify.com/track/6nJPHXRpKYv2yqtalEjKy5)** — Korn
 <!-- now-playing:end -->
 
 ### Selected work
