@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Haven't Been Doing So Well](https://open.spotify.com/track/0MfZURmmGTIobgW6YPTZiY)** — Frank Turner
+> On the turntable: **[If Ever I Stray](https://open.spotify.com/track/412HQ0uQcQJHbOmuDjt9uP)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
