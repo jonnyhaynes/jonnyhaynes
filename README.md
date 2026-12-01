@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Something Magical](https://open.spotify.com/track/2683oae7hYvN154YDjfJ82)** — Daði Freyr
+> On the turntable: **[Little Saint Nick - 1991 Remix](https://open.spotify.com/track/5xlS0QkVrSH7ssEbBgBzbM)** — The Beach Boys
 <!-- now-playing:end -->
 
 ### Selected work
