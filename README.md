@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[If Ever I Stray](https://open.spotify.com/track/412HQ0uQcQJHbOmuDjt9uP)** — Frank Turner
+> On the turntable: **[Do One](https://open.spotify.com/track/2rQTiDllzGwt9BD1puj6v9)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
