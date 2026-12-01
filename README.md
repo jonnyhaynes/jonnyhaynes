@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Eat the Meek](https://open.spotify.com/track/1YDPPxjJEefvaKTcB52VM5)** — Frank Turner
+> On the turntable: **[Try, Try, Try](https://open.spotify.com/track/1P5dqn2alGf98KJzWU6iCE)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
