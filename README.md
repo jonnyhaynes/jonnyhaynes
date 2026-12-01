@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Bury Me - Remastered 2011](https://open.spotify.com/track/67T8GmlYhtMpPGzGXzXgIw)** — The Smashing Pumpkins
+> On the turntable: **[Beguiled](https://open.spotify.com/track/5k681d55bVEPynShcRoPgW)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
