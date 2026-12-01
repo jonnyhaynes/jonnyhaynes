@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Try, Try, Try](https://open.spotify.com/track/1P5dqn2alGf98KJzWU6iCE)** — The Smashing Pumpkins
+> On the turntable: **[This Time](https://open.spotify.com/track/2d6dhdNVmJjrcVhSzQaYRt)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
