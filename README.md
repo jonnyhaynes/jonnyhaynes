@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Road](https://open.spotify.com/track/1nrjALVo4hloxsFQeVeMxI)** — Frank Turner
+> On the turntable: **[Dirt and Gold](https://open.spotify.com/track/6L0R4BzWhgo7xpprzsa2hb)** — The Lottery Winners, Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
