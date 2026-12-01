@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Sleigh Ride](https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ)** — The Ronettes
+> Last on the turntable: **[Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5)** — Kelly Clarkson
 <!-- now-playing:end -->
 
 ### Selected work
