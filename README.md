@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[This Time](https://open.spotify.com/track/2d6dhdNVmJjrcVhSzQaYRt)** — The Smashing Pumpkins
+> On the turntable: **[Pennies - Remastered 2012](https://open.spotify.com/track/6Mc4bMZVQb13wayZbUPtuW)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
