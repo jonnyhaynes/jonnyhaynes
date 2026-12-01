@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Beguiled](https://open.spotify.com/track/5k681d55bVEPynShcRoPgW)** — The Smashing Pumpkins
+> Last on the turntable: **[Another Brick in the Wall, Pt. 1, 2, 3 - Pink Floyd Cover](https://open.spotify.com/track/5fBI2YzuyOVF0nkYjIGjJv)** — Korn
 <!-- now-playing:end -->
 
 ### Selected work
