@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Pennies - Remastered 2012](https://open.spotify.com/track/6Mc4bMZVQb13wayZbUPtuW)** — The Smashing Pumpkins
+> On the turntable: **[Mellon Collie And The Infinite Sadness - Remastered 2012](https://open.spotify.com/track/6jrNtWLvTRQhIzWkeU9IFX)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
