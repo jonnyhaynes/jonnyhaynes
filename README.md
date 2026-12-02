@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Times Like These](https://open.spotify.com/track/67vYdAAM3oGsEImCRfbtsF)** — Foo Fighters
+> On the turntable: **[Muzzle](https://open.spotify.com/track/00v4lmhz4Uwq9r7DvCfVSR)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
