@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Blew Away - Remastered](https://open.spotify.com/track/5kSqhwSvi0Zc932k1OtzFL)** — The Smashing Pumpkins
+> On the turntable: **[Silvery Sometimes \(Ghosts\)](https://open.spotify.com/track/4XvRYHEdqoPzt8pDNZpEzk)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
