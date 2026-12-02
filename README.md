@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Drain You](https://open.spotify.com/track/0bTLGlCqwZXwJGWGE2Dywg)** — Nirvana
+> On the turntable: **[In The Garage - 2024 Remaster](https://open.spotify.com/track/5sB8RcXcW062FOOPE9C9Ms)** — Weezer
 <!-- now-playing:end -->
 
 ### Selected work
