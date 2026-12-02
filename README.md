@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Today - 2011 Remaster](https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak)** — The Smashing Pumpkins
+> On the turntable: **[Tonight, Tonight - Remastered 2012](https://open.spotify.com/track/7bu0znpSbTks0O6I98ij0W)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
