@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Mayonaise - 2011 Remaster](https://open.spotify.com/track/0jmKzJmUEKNbC7eU8YfOiA)** — The Smashing Pumpkins
+> On the turntable: **[Cupid De Locke - Remastered 2012](https://open.spotify.com/track/7zwwvrJAWGjfc9wFD3bVzZ)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
