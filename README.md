@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[War Dreams Of Itself](https://open.spotify.com/track/2WHioHWgk9s0SzSOHAe70S)** — The Smashing Pumpkins
+> On the turntable: **[Bodies](https://open.spotify.com/track/2PZ7nhX0bRbbC6FK4kXes1)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
