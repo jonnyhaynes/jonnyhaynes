@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[...Said Sadly](https://open.spotify.com/track/6srbZfavCrLbuU4BvGzo0L)** — The Smashing Pumpkins
+> On the turntable: **[Snail - Remastered 2011](https://open.spotify.com/track/3gMiWchHpcuPDDDLjwszFk)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
