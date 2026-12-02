@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Silvery Sometimes \(Ghosts\)](https://open.spotify.com/track/4XvRYHEdqoPzt8pDNZpEzk)** — The Smashing Pumpkins
+> On the turntable: **[The Beginning Is The End Is The Beginning - Batman & Robin Soundtrack Version](https://open.spotify.com/track/6kV5VZhLN5yVUXs1Qq40Lw)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
