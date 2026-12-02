@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Eulogy](https://open.spotify.com/track/0RVFjx2HwbHcl5SCSADpFP)** — TOOL
+> On the turntable: **[Loser](https://open.spotify.com/track/5NTZM8YYeKM2YsGSffVIge)** — Beck
 <!-- now-playing:end -->
 
 ### Selected work
