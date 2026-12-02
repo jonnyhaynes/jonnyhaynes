@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Crush - Remastered 2011](https://open.spotify.com/track/4ZSSsEJHMu93TV1H0i1e8s)** — The Smashing Pumpkins
+> On the turntable: **[Cherry](https://open.spotify.com/track/1IcntJrLDXf6mNoHXDU5Tx)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
