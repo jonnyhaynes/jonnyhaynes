@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Uwa! So Jingle Bells \(Undertale\)](https://open.spotify.com/track/0j0n7vquFP1ImeHE036yvy)** — Tee Lopes, GameChops
+> On the turntable: **[Snowpoint City \(From "Pokémon Diamond / Pearl / Platinum"\)](https://open.spotify.com/track/5NeYA8jxWzCEqV6jWhrKSr)** — insaneintherainmusic
 <!-- now-playing:end -->
 
 ### Selected work
