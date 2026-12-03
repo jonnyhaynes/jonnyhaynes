@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Please Come Home for Christmas - 2013 Remaster](https://open.spotify.com/track/5WT7czkl5fzyFAdAFjAPmg)** — Eagles
+> On the turntable: **[Fairytale of New York \(feat. Kirsty MacColl\)](https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK)** — The Pogues, Kirsty MacColl
 <!-- now-playing:end -->
 
 ### Selected work
