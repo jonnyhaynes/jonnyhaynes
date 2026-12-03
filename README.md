@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Maybe You Still Call It Christmas](https://open.spotify.com/track/6kNt0B13IYjnaCZbN0KnGG)** — Phantom Planet
+> On the turntable: **[Christmas Karaoke](https://open.spotify.com/track/2Z4xG23HEwZhFqgerJtYnE)** — American Authors
 <!-- now-playing:end -->
 
 ### Selected work
