@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Gael](https://open.spotify.com/track/63h2ArgscjIkpFO48MD5g9)** — Alternative Ulster
+> On the turntable: **[Auld Lang Syne](https://open.spotify.com/track/1Fc0M2WAPG87FzUHkRUfwK)** — Clann An Drumma
 <!-- now-playing:end -->
 
 ### Selected work
