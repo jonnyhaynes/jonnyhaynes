@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Xmas Has Been X'ed](https://open.spotify.com/track/0DO2PZ9FR23Ul3MYMkYrXn)** — NOFX
+> On the turntable: **[The Christmas Song](https://open.spotify.com/track/74vAkZaoEU54yZdOoSLrTa)** — The Raveonettes
 <!-- now-playing:end -->
 
 ### Selected work
