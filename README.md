@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[You're a Mean One, Mr. Grinch](https://open.spotify.com/track/7EUR0M4BLyUAbar1kTFNnq)** — Small Town Titans
+> On the turntable: **[Christmas Dubstep](https://open.spotify.com/track/2LcKfPjp4D0GpO3aVhU28q)** — Neoclassic
 <!-- now-playing:end -->
 
 ### Selected work
