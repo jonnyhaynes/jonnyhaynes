@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[X-M@$](https://open.spotify.com/track/1a8UIPEA1syyBSNhWwRfrY)** — Corey Taylor
+> Last on the turntable: **[Back Door Santa](https://open.spotify.com/track/2WhXgMG0rkNekIB98RHfEM)** — The Black Crowes
 <!-- now-playing:end -->
 
 ### Selected work
