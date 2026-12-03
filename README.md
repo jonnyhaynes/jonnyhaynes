@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[All I Want for Christmas Is You - 2005](https://open.spotify.com/track/5b3JH0PESwZeVr5TdUtHgy)** — My Chemical Romance
+> On the turntable: **[Happy Xmas \(War Is Over\) - Remastered 2010](https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b)** — John Lennon, Yoko Ono
 <!-- now-playing:end -->
 
 ### Selected work
