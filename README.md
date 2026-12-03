@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Happy X-Mas \(War Is Over\) - Holiday Version](https://open.spotify.com/track/4RT2cdLuHfobI0JdqW7V1W)** — Shinedown
+> On the turntable: **[Please Come Home for Christmas - 2013 Remaster](https://open.spotify.com/track/5WT7czkl5fzyFAdAFjAPmg)** — Eagles
 <!-- now-playing:end -->
 
 ### Selected work
