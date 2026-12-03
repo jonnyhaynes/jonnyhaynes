@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Fairytale of New York \(feat. Kirsty MacColl\)](https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK)** — The Pogues, Kirsty MacColl
+> On the turntable: **[Little Drummer Boy - Recorded at Spotify Studios NYC](https://open.spotify.com/track/4LNVLKu0TMn4DQ8RJsIdwP)** — Joan Jett & the Blackhearts
 <!-- now-playing:end -->
 
 ### Selected work
