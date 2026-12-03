@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Level 5 Shiver Star, Stage 1 \(From "Kirby 64, The Crystal Shards"\)](https://open.spotify.com/track/4XsbuWMRebNINnAcIvSst0)** — Arcade Player
+> On the turntable: **[Freezeezy Peak, Christmas Lights On](https://open.spotify.com/track/6LIEdjYARpTj5cbN9nOFQB)** — Arcade Player
 <!-- now-playing:end -->
 
 ### Selected work
