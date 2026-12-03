@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Christmas Song](https://open.spotify.com/track/74vAkZaoEU54yZdOoSLrTa)** — The Raveonettes
+> On the turntable: **[Maybe You Still Call It Christmas](https://open.spotify.com/track/6kNt0B13IYjnaCZbN0KnGG)** — Phantom Planet
 <!-- now-playing:end -->
 
 ### Selected work
