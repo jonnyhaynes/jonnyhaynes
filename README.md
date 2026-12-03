@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Toy Day \(From "Animal Crossing"\)](https://open.spotify.com/track/6eiN7ppvNUNq1mgwPHKKQm)** — Tokyo Elvis, GameChops
+> On the turntable: **[Carol of the Goddess](https://open.spotify.com/track/6VJmLgSRBYV7vW0R4mfJNz)** — Wayne Strange
 <!-- now-playing:end -->
 
 ### Selected work
