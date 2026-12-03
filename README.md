@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[My December](https://open.spotify.com/track/0fxGA5lxrdYNYoE7yJxTNZ)** — Linkin Park
+> On the turntable: **[All I Want for Christmas Is You - 2005](https://open.spotify.com/track/5b3JH0PESwZeVr5TdUtHgy)** — My Chemical Romance
 <!-- now-playing:end -->
 
 ### Selected work
