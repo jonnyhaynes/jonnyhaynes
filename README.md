@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Minuit, chrétiens](https://open.spotify.com/track/5LUCQkwC3Bj2TpsNkrDNne)** — La Chorale De Noël, Les Enfants de Noël, Petit Papa Noël
+> On the turntable: **[Uwa! So Jingle Bells \(Undertale\)](https://open.spotify.com/track/0j0n7vquFP1ImeHE036yvy)** — Tee Lopes, GameChops
 <!-- now-playing:end -->
 
 ### Selected work
