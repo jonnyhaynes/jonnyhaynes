@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Carol of the Goddess](https://open.spotify.com/track/6VJmLgSRBYV7vW0R4mfJNz)** — Wayne Strange
+> On the turntable: **[Clock Town Sleigh Ride](https://open.spotify.com/track/46IuZ3CMyejD5sQux0s7wO)** — Eric Buchholz, Kylydian, Wayne Strange
 <!-- now-playing:end -->
 
 ### Selected work
