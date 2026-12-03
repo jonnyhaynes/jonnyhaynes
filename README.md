@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Bird Machine - Jingle Bells Version](https://open.spotify.com/track/6t0KVCE10aI5wUeodIHhmW)** — DJ Snake, Alesia
+> On the turntable: **[SuperJam \(Deck the Halls\)](https://open.spotify.com/track/5OtqPBN6AqU0sCpweM0gUx)** — Juyen Sebulba
 <!-- now-playing:end -->
 
 ### Selected work
