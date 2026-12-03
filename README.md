@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Invitations: I'm dreaming of home](https://open.spotify.com/track/7oL2fgB88pTfgCsXQnoUo5)** — Philippe Rombi, Calum Anthony Beaton/David Bruce/Griogair Lawrie/Ivan McDonald/London Symphony Orchestra/Philippe Rombi, London Symphony Orchestra
+> On the turntable: **[Minuit, chrétiens](https://open.spotify.com/track/5LUCQkwC3Bj2TpsNkrDNne)** — La Chorale De Noël, Les Enfants de Noël, Petit Papa Noël
 <!-- now-playing:end -->
 
 ### Selected work
