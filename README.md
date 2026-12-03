@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Happy Holidays \(Beef Wellington Remix\)](https://open.spotify.com/track/5i5EdIre1Q7sLBQuH9p2cJ)** — Bing Crosby, Randy Edelman
+> On the turntable: **[It's Beginning to Look a Lot Like Christmas \(with Mitchell Ayres & His Orchestra\)](https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa)** — Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra
 <!-- now-playing:end -->
 
 ### Selected work
