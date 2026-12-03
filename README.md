@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Yuletide](https://open.spotify.com/track/5ErR4SLKWw1akceet2M2iO)** — Ballpoint
+> On the turntable: **[Happy Holidays \(Beef Wellington Remix\)](https://open.spotify.com/track/5i5EdIre1Q7sLBQuH9p2cJ)** — Bing Crosby, Randy Edelman
 <!-- now-playing:end -->
 
 ### Selected work
