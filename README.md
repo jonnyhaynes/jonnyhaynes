@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Freezeezy Peak, Christmas Lights On](https://open.spotify.com/track/6LIEdjYARpTj5cbN9nOFQB)** — Arcade Player
+> On the turntable: **[Toy Day \(From "Animal Crossing"\)](https://open.spotify.com/track/6eiN7ppvNUNq1mgwPHKKQm)** — Tokyo Elvis, GameChops
 <!-- now-playing:end -->
 
 ### Selected work
