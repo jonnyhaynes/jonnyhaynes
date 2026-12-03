@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Snowpoint City \(From "Pokémon Diamond / Pearl / Platinum"\)](https://open.spotify.com/track/5NeYA8jxWzCEqV6jWhrKSr)** — insaneintherainmusic
+> On the turntable: **[Freezy Flake Galaxy \(From "Super Mario Galaxy 2"\)](https://open.spotify.com/track/0vFd2RNpVmbrRKuCOEI6ek)** — Qumu
 <!-- now-playing:end -->
 
 ### Selected work
