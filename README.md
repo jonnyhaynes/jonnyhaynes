@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Karaoke](https://open.spotify.com/track/2Z4xG23HEwZhFqgerJtYnE)** — American Authors
+> On the turntable: **[12 Days of Christmas](https://open.spotify.com/track/02SAP5qoj5GWubcKJDgXX9)** — Relient K
 <!-- now-playing:end -->
 
 ### Selected work
