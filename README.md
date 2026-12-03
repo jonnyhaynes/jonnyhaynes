@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas, Baby Please Come Home](https://open.spotify.com/track/7Mro8PBi6rIFtzWR3Yh9x4)** — Anberlin
+> On the turntable: **[Xmas Has Been X'ed](https://open.spotify.com/track/0DO2PZ9FR23Ul3MYMkYrXn)** — NOFX
 <!-- now-playing:end -->
 
 ### Selected work
