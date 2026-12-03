@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Kakariko Village](https://open.spotify.com/track/5Ta921nULUWyuydw7j3u4z)** — Eric Buchholz, David Russell, Steven Higbee
+> Last on the turntable: **[X-M@$](https://open.spotify.com/track/1a8UIPEA1syyBSNhWwRfrY)** — Corey Taylor
 <!-- now-playing:end -->
 
 ### Selected work
