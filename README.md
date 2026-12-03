@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Happy Xmas \(War Is Over\) - Remastered 2010](https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b)** — John Lennon, Yoko Ono
+> On the turntable: **[Christmas, Baby Please Come Home](https://open.spotify.com/track/7Mro8PBi6rIFtzWR3Yh9x4)** — Anberlin
 <!-- now-playing:end -->
 
 ### Selected work
