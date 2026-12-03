@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Mull Of Kintyre - Remastered 1993](https://open.spotify.com/track/5yrgufPBA1PqSIOHZHrkYa)** — Wings
+> On the turntable: **[Invitations: I'm dreaming of home](https://open.spotify.com/track/7oL2fgB88pTfgCsXQnoUo5)** — Philippe Rombi, Calum Anthony Beaton/David Bruce/Griogair Lawrie/Ivan McDonald/London Symphony Orchestra/Philippe Rombi, London Symphony Orchestra
 <!-- now-playing:end -->
 
 ### Selected work
