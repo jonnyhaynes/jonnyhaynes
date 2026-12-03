@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[SuperJam \(Deck the Halls\)](https://open.spotify.com/track/5OtqPBN6AqU0sCpweM0gUx)** — Juyen Sebulba
+> On the turntable: **[stay away](https://open.spotify.com/track/0R3rjhpOOTnT6CFkbWGuHt)** — angrew
 <!-- now-playing:end -->
 
 ### Selected work
