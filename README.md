@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Dubstep](https://open.spotify.com/track/2LcKfPjp4D0GpO3aVhU28q)** — Neoclassic
+> On the turntable: **[Bird Machine - Jingle Bells Version](https://open.spotify.com/track/6t0KVCE10aI5wUeodIHhmW)** — DJ Snake, Alesia
 <!-- now-playing:end -->
 
 ### Selected work
