@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Auld Lang Syne](https://open.spotify.com/track/1Fc0M2WAPG87FzUHkRUfwK)** — Clann An Drumma
+> On the turntable: **[Mull Of Kintyre - Remastered 1993](https://open.spotify.com/track/5yrgufPBA1PqSIOHZHrkYa)** — Wings
 <!-- now-playing:end -->
 
 ### Selected work
