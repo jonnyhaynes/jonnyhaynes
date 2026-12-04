@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Back Door Santa](https://open.spotify.com/track/2WhXgMG0rkNekIB98RHfEM)** — The Black Crowes
+> On the turntable: **[Afterthought](https://open.spotify.com/track/6609TenS3jD86O4yqjX0Ql)** — Super Sometimes
 <!-- now-playing:end -->
 
 ### Selected work
