@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Spork](https://open.spotify.com/track/0lK5keaN0QmHG6hKnxtnzc)** — Super Sometimes
+> Last on the turntable: **[Losing This Game](https://open.spotify.com/track/74sc3adYOihDfTsMleJkJm)** — Super Sometimes
 <!-- now-playing:end -->
 
 ### Selected work
