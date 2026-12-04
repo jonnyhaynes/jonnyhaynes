@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Common Place](https://open.spotify.com/track/1UVlfG4kaU3E380wTSuGX9)** — Super Sometimes
+> On the turntable: **[Afterthought](https://open.spotify.com/track/6609TenS3jD86O4yqjX0Ql)** — Super Sometimes
 <!-- now-playing:end -->
 
 ### Selected work
