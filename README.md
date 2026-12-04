@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Afterthought](https://open.spotify.com/track/6609TenS3jD86O4yqjX0Ql)** — Super Sometimes
+> Last on the turntable: **[Say Something Now](https://open.spotify.com/track/6omMy5a5iMndwpjHTr0UAa)** — Super Sometimes
 <!-- now-playing:end -->
 
 ### Selected work
