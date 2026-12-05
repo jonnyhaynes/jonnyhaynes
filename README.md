@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Losing This Game](https://open.spotify.com/track/74sc3adYOihDfTsMleJkJm)** — Super Sometimes
+> On the turntable: **[All Alone on Christmas](https://open.spotify.com/track/7kwAGjaoIvIEfL2poi9A1U)** — Darlene Love
 <!-- now-playing:end -->
 
 ### Selected work
