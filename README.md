@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Sleigh Ride](https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ)** — The Ronettes
+> On the turntable: **[Wonderful Christmastime - Edited Version / Remastered 2011](https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu)** — Paul McCartney
 <!-- now-playing:end -->
 
 ### Selected work
