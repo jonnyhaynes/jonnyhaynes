@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Elmo's Awesome Bike](https://open.spotify.com/track/3P5Bq6VYZVP4v6jAnCTb1M)** — Elmo, Sesame Street
+> Last on the turntable: **[I Wish It Could Be Christmas Everyday](https://open.spotify.com/track/1mH6tZC6iXIHPI6EixCwxw)** — Wizzard
 <!-- now-playing:end -->
 
 ### Selected work
