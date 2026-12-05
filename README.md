@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975](https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee)** — Bruce Springsteen
+> Last on the turntable: **[White Christmas - Spotify Singles - Holiday, Recorded at Air Studios, London](https://open.spotify.com/track/7F9oCEKbqjN99cV5HpvYER)** — George Ezra
 <!-- now-playing:end -->
 
 ### Selected work
