@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Back In The Doghouse](https://open.spotify.com/track/3OCN2yjcUXOYeMXODfJo9Y)** — Seasick Steve
+> Last on the turntable: **[Dog House Boogie](https://open.spotify.com/track/0SDTzDSgWtubBf17qR4xed)** — Seasick Steve
 <!-- now-playing:end -->
 
 ### Selected work
