@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Treasures](https://open.spotify.com/track/0fgdoeMlg0fnr8MDZSF98D)** — Seasick Steve
+> On the turntable: **[Back In The Doghouse](https://open.spotify.com/track/3OCN2yjcUXOYeMXODfJo9Y)** — Seasick Steve
 <!-- now-playing:end -->
 
 ### Selected work
