@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Above Ground Boogie](https://open.spotify.com/track/5YobVkamTIKsdLZRFIdOCz)** — Seasick Steve
+> On the turntable: **[Baker Street](https://open.spotify.com/track/3V07f70cRjUDg4KqDzHhFg)** — Gerry Rafferty
 <!-- now-playing:end -->
 
 ### Selected work
