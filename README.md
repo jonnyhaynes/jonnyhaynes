@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Santa Claus Is Comin' to Town](https://open.spotify.com/track/79Q91QlWYlB3ZLD35msDoU)** — Joel Paterson
+> On the turntable: **[Rockin' Around The Christmas Tree](https://open.spotify.com/track/1QMXqTrvfCxbYhtvb1A2vG)** — Joel Paterson
 <!-- now-playing:end -->
 
 ### Selected work
