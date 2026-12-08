@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[O Little Town ...](https://open.spotify.com/track/3Kj22thHtaMxNv1yudtfwA)** — The Vara-Tones
+> On the turntable: **[Mamacita dónde está Santa Claus](https://open.spotify.com/track/5VloBR9oFXqzrfz5hmyJoy)** — Sr. Maldad
 <!-- now-playing:end -->
 
 ### Selected work
