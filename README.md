@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I've Got My Love To Keep Me Warm](https://open.spotify.com/track/0WiYbUyoED7JaGBjh3FM5L)** — Joel Paterson
+> On the turntable: **[Mary's Boy Child](https://open.spotify.com/track/0FyPnK5kJvzhJiOnMvj2Lv)** — Fender Brothers
 <!-- now-playing:end -->
 
 ### Selected work
