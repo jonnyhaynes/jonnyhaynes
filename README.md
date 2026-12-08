@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[25 de Desembre](https://open.spotify.com/track/19Pio4RvlMA0dWQvRX9y7m)** — Tàrraco Surfers
+> On the turntable: **[White Christmas \(feat. Johnny Farina\)](https://open.spotify.com/track/5y8IXtaMdZltibTMhqlfPl)** — Santo, Johnny, Johnny Farina
 <!-- now-playing:end -->
 
 ### Selected work
