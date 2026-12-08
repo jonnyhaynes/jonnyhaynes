@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Tidings Of Comfort And Joy](https://open.spotify.com/track/0Jgp1ppbsG3EYX3J0dJd90)** — The Volcanics
+> On the turntable: **[Santa Claus Is Comin' to Town](https://open.spotify.com/track/79Q91QlWYlB3ZLD35msDoU)** — Joel Paterson
 <!-- now-playing:end -->
 
 ### Selected work
