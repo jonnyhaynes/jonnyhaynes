@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[South of the Equator](https://open.spotify.com/track/3iODpSh8OY9AZaHDYPWfAQ)** — Martin Cilia
+> On the turntable: **[Tidings Of Comfort And Joy](https://open.spotify.com/track/0Jgp1ppbsG3EYX3J0dJd90)** — The Volcanics
 <!-- now-playing:end -->
 
 ### Selected work
