@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Matchstick Girl](https://open.spotify.com/track/0Js2UVsLFqlBzUCjW673bF)** — The Manakooras
+> Last on the turntable: **[Have Yourself a Surfy Little Christmas](https://open.spotify.com/track/4JaLW8xvPRKsHMHMPmUh7y)** — The Farfisas
 <!-- now-playing:end -->
 
 ### Selected work
