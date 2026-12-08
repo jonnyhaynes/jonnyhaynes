@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Mamacita dónde está Santa Claus](https://open.spotify.com/track/5VloBR9oFXqzrfz5hmyJoy)** — Sr. Maldad
+> On the turntable: **[25 de Desembre](https://open.spotify.com/track/19Pio4RvlMA0dWQvRX9y7m)** — Tàrraco Surfers
 <!-- now-playing:end -->
 
 ### Selected work
