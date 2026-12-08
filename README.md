@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Jingle Bells](https://open.spotify.com/track/7HD9gN1s26YxC2cQ78xhns)** — The Wave Benders
+> On the turntable: **[South of the Equator](https://open.spotify.com/track/3iODpSh8OY9AZaHDYPWfAQ)** — Martin Cilia
 <!-- now-playing:end -->
 
 ### Selected work
