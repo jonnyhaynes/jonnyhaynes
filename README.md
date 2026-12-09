@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Supernaut](https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC)** — Mastodon
+> Last on the turntable: **[Never Gonna Give You Up - 2022 Remaster](https://open.spotify.com/track/0yNttAVwMr39qyODHNIkrY)** — Rick Astley
 <!-- now-playing:end -->
 
 ### Selected work
