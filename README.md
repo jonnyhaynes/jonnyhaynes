@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Talk Dirty To Me](https://open.spotify.com/track/01R0Xdwje645C6xFCnMRvm)** — Poison
+> On the turntable: **[Supernaut](https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC)** — Mastodon
 <!-- now-playing:end -->
 
 ### Selected work
