@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Never Gonna Give You Up - 2022 Remaster](https://open.spotify.com/track/0yNttAVwMr39qyODHNIkrY)** — Rick Astley
+> On the turntable: **[Word Up!](https://open.spotify.com/track/1pHPpLVH2XEN0xYRoQs4wq)** — Korn
 <!-- now-playing:end -->
 
 ### Selected work
