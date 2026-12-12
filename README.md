@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Wonderful Christmastime - Edited Version / Remastered 2011](https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu)** — Paul McCartney
+> On the turntable: **[Jingle Bell Rock - Daryl's Version](https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU)** — Daryl Hall & John Oates
 <!-- now-playing:end -->
 
 ### Selected work
