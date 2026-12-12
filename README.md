@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Jingle Bell Rock - Daryl's Version](https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU)** — Daryl Hall & John Oates
+> On the turntable: **[Last Christmas](https://open.spotify.com/track/2IprIjGNRlj3TfqUWCAo0C)** — Taylor Swift
 <!-- now-playing:end -->
 
 ### Selected work
