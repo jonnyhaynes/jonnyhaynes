@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Memories](https://open.spotify.com/track/6UTGgnbz0gk6lN7ELLq9Kk)** — Frank Sinatra
+> On the turntable: **[Little Saint Nick](https://open.spotify.com/track/75dfH68JDisE8dDaD4KlVY)** — The Beach Boys
 <!-- now-playing:end -->
 
 ### Selected work
