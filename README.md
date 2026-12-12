@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[It's Beginning to Look a Lot like Christmas](https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1)** — Michael Bublé
+> On the turntable: **[Cold December Night](https://open.spotify.com/track/0h2dcuCb1emDJa6UfghZWq)** — Michael Bublé
 <!-- now-playing:end -->
 
 ### Selected work
