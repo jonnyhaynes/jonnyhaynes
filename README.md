@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Deck the Halls with Boughs of War Pigs](https://open.spotify.com/track/4FgFTkj8FajzrG0erKj0Dd)** — Outlaws of Ravenhurst
+> Last on the turntable: **[Drummer Boy](https://open.spotify.com/track/0Pd4lsvSDPkcNCxbcz0UeV)** — Justin Bieber, Busta Rhymes
 <!-- now-playing:end -->
 
 ### Selected work
