@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Corner Store On Christmas](https://open.spotify.com/track/25IldGhO9uJhwcBWqijAa2)** — Bowling For Soup
+> On the turntable: **[Silent Night/Away in the Manger](https://open.spotify.com/track/1HHuiIzSziebN0OafZqdhh)** — Relient K
 <!-- now-playing:end -->
 
 ### Selected work
