@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Don't Wanna Spend Another Christmas Without You](https://open.spotify.com/track/7u33pO8udKOORsm455bo9l)** — The Ready Set
+> On the turntable: **[Do You Hear What I Hear?](https://open.spotify.com/track/5mzHeMljcgkM8gLfICqtCx)** — William Beckett
 <!-- now-playing:end -->
 
 ### Selected work
