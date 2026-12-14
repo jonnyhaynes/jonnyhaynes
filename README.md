@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Oi To The World](https://open.spotify.com/track/4D0J6CjPiBSG8nA5OXlhZ2)** — No Doubt
+> On the turntable: **[12 Days Of A Pop-Punk Christmas](https://open.spotify.com/track/3a0JYuE4yo9xtGon59a7t9)** — Jarrod Alonge
 <!-- now-playing:end -->
 
 ### Selected work
