@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Silent Night/Away in the Manger](https://open.spotify.com/track/1HHuiIzSziebN0OafZqdhh)** — Relient K
+> On the turntable: **[Santa Claus Is Thumbing to Town](https://open.spotify.com/track/6pR8fQrIRaH4WAgjA2JHE6)** — Relient K
 <!-- now-playing:end -->
 
 ### Selected work
