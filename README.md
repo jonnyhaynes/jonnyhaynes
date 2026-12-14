@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Santa Looked a Lot Like Daddy](https://open.spotify.com/track/7fh6o8BDBpnTeRIM9zH9kY)** — Bowling For Soup
+> On the turntable: **[I Saw Mommy Kissing Santa Claus](https://open.spotify.com/track/5uEmxi6Kl3MSowBuVxWCIR)** — Bowling For Soup
 <!-- now-playing:end -->
 
 ### Selected work
