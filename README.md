@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Nothing For Christmas](https://open.spotify.com/track/1HCAnSPPJpEpy89sYLq59t)** — New Found Glory
+> On the turntable: **[Everything's Gonna Be Cool This Christmas](https://open.spotify.com/track/5SqHDVKRcZ1gRzVuMsMRpK)** — Eels
 <!-- now-playing:end -->
 
 ### Selected work
