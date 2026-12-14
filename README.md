@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Had A Heart](https://open.spotify.com/track/32l3HV3vwkoVjagjLGdJll)** — Real Friends
+> On the turntable: **[This Christmas \(I'll Burn It To The Ground\)](https://open.spotify.com/track/4lc26OWTRFdEZediB0picq)** — Set It Off
 <!-- now-playing:end -->
 
 ### Selected work
