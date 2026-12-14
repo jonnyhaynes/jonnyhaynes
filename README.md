@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Everything's Gonna Be Cool This Christmas](https://open.spotify.com/track/5SqHDVKRcZ1gRzVuMsMRpK)** — Eels
+> On the turntable: **[O Come All Ye Faithful](https://open.spotify.com/track/7dM5NHRKrNUCDJQbn9KsGS)** — Weezer
 <!-- now-playing:end -->
 
 ### Selected work
