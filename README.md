@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Brings Me Down](https://open.spotify.com/track/6JT5mL6HCTBIFWeYNMfexd)** — Sparks The Rescue
+> On the turntable: **[Last Christmas](https://open.spotify.com/track/6age8uAc8OYvUJOTONw0Kj)** — August Burns Red
 <!-- now-playing:end -->
 
 ### Selected work
