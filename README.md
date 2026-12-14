@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Down To Us](https://open.spotify.com/track/6S0kOCJliE8NQYhD5qlMJj)** — Let's Get It
+> On the turntable: **[Joy To The World](https://open.spotify.com/track/5jTqR4j8UMJgI2m1iwiMcK)** — Hawk Nelson
 <!-- now-playing:end -->
 
 ### Selected work
