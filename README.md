@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Lights](https://open.spotify.com/track/5Kl7ZklgYOFjNWTFk5Q5QL)** — Yellowcard
+> On the turntable: **[I Don't Wanna Spend Another Christmas Without You](https://open.spotify.com/track/6hBQ4h8NEbNKOlBOH9ULhB)** — The Ready Set
 <!-- now-playing:end -->
 
 ### Selected work
