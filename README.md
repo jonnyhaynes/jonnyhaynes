@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Merry Christmas, Kiss My Ass](https://open.spotify.com/track/416Ij4Ot3Ona8u4cdU8rwY)** — All Time Low
+> On the turntable: **[Pussy Poppin' for Santa](https://open.spotify.com/track/72tPyK3zFRdACZtQvWoSKe)** — Heath Hussar
 <!-- now-playing:end -->
 
 ### Selected work
