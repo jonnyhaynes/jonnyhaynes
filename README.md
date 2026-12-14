@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[This Christmas \(I'll Burn It To The Ground\)](https://open.spotify.com/track/4lc26OWTRFdEZediB0picq)** — Set It Off
+> On the turntable: **[Christmas With You](https://open.spotify.com/track/0enn0hF3toElN9rxQVMo4Y)** — Artist Vs Poet
 <!-- now-playing:end -->
 
 ### Selected work
