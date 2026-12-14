@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Nothing For Christmas](https://open.spotify.com/track/2wGJxhH25BgVkZ5c7EBwA9)** — New Found Glory
+> On the turntable: **[12 Days Of A Pop-Punk Christmas](https://open.spotify.com/track/3a0JYuE4yo9xtGon59a7t9)** — Jarrod Alonge
 <!-- now-playing:end -->
 
 ### Selected work
