@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The First Noël](https://open.spotify.com/track/0UditGau6QnvAXPEbxPPsQ)** — Alex Ernst
+> On the turntable: **[Santa Looked a Lot Like Daddy](https://open.spotify.com/track/7fh6o8BDBpnTeRIM9zH9kY)** — Bowling For Soup
 <!-- now-playing:end -->
 
 ### Selected work
