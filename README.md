@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Yule Shoot Your Eye Out - Bonus Track](https://open.spotify.com/track/24ZZV8nmMT0TD5jVdkqNhK)** — Fall Out Boy
+> On the turntable: **[Merry Christmas, Kiss My Ass](https://open.spotify.com/track/416Ij4Ot3Ona8u4cdU8rwY)** — All Time Low
 <!-- now-playing:end -->
 
 ### Selected work
