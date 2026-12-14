@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[This Christmas](https://open.spotify.com/track/7E7UX0xNqCJ6GBfoG1S9iJ)** — The Summer Set
+> On the turntable: **[Home Alone Theme](https://open.spotify.com/track/0jl64Y2F2jEgWdD1iCAWDx)** — August Burns Red
 <!-- now-playing:end -->
 
 ### Selected work
