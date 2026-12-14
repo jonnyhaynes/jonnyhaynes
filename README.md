@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[There Will Be No Christmas](https://open.spotify.com/track/0tvLHpcJ9K8rOJJ46p3CCO)** — Crown The Empire
+> On the turntable: **[Merry Christmas, Happy Holidays](https://open.spotify.com/track/5ejyBE8n81BepI2NJO3BEI)** — Issues
 <!-- now-playing:end -->
 
 ### Selected work
