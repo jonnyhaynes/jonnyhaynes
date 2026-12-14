@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Making Christmas](https://open.spotify.com/track/2W9IyiUawRDws73eD1zsDE)** — Rise Against
+> On the turntable: **[Christmas Lights](https://open.spotify.com/track/5Kl7ZklgYOFjNWTFk5Q5QL)** — Yellowcard
 <!-- now-playing:end -->
 
 ### Selected work
