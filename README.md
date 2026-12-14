@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Drag](https://open.spotify.com/track/61EROL9kSJ5qhn1UH9mqc5)** — I DONT KNOW HOW BUT THEY FOUND ME
+> Last on the turntable: **[Emo Christmas](https://open.spotify.com/track/6RwVDSgtBKFfoxWK8ZIvAP)** — Wavves
 <!-- now-playing:end -->
 
 ### Selected work
