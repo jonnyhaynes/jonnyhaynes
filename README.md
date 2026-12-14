@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Christmas Waltz](https://open.spotify.com/track/2zdsW2pidYdaB0PM8Yk47K)** — Sleeping At Last
+> On the turntable: **[O Come, O Come Emmanuel](https://open.spotify.com/track/7rZci3sRu1CLjAJRsId7FO)** — Sleeping At Last
 <!-- now-playing:end -->
 
 ### Selected work
