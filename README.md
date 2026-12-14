@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Won't Be Home For Christmas](https://open.spotify.com/track/2L2G7oSwBi0iseSKzUKXJ6)** — blink-182
+> On the turntable: **[Right Where You Want Me To Be](https://open.spotify.com/track/58qF66l5z6MuoZiUVcF9zS)** — A Day To Remember
 <!-- now-playing:end -->
 
 ### Selected work
