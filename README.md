@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Right Where You Want Me To Be](https://open.spotify.com/track/58qF66l5z6MuoZiUVcF9zS)** — A Day To Remember
+> On the turntable: **[Ex-Miss](https://open.spotify.com/track/0GematrDvLx1cEh5tTZY4Y)** — New Found Glory
 <!-- now-playing:end -->
 
 ### Selected work
