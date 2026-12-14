@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Don't Wanna Spend Another Christmas Without You](https://open.spotify.com/track/6hBQ4h8NEbNKOlBOH9ULhB)** — The Ready Set
+> On the turntable: **[The First Noël](https://open.spotify.com/track/0UditGau6QnvAXPEbxPPsQ)** — Alex Ernst
 <!-- now-playing:end -->
 
 ### Selected work
