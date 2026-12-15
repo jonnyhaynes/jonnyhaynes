@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[la noia](https://open.spotify.com/track/49R1F3rIdSzuPk7AcHi6d1)** — Angelina Mango
+> Last on the turntable: **[Jako](https://open.spotify.com/track/2MiEtw8UquKvxOwu47oTMu)** — Ladaniva
 <!-- now-playing:end -->
 
 ### Selected work
