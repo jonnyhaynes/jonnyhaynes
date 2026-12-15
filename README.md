@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Emo Christmas](https://open.spotify.com/track/6RwVDSgtBKFfoxWK8ZIvAP)** — Wavves
+> On the turntable: **[Teresa & Maria](https://open.spotify.com/track/7n3Czk07KugPQOWuqCHDmF)** — alyona alyona, Jerry Heil
 <!-- now-playing:end -->
 
 ### Selected work
