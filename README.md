@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Teresa & Maria](https://open.spotify.com/track/7n3Czk07KugPQOWuqCHDmF)** — alyona alyona, Jerry Heil
+> Last on the turntable: **[la noia](https://open.spotify.com/track/49R1F3rIdSzuPk7AcHi6d1)** — Angelina Mango
 <!-- now-playing:end -->
 
 ### Selected work
