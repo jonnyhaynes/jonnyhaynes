@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[On This Winter's Night](https://open.spotify.com/track/3TiOnQWFP01SjNr4dcf2nW)** — Lady A
+> On the turntable: **[Christmas](https://open.spotify.com/track/61SIXypfR2NGJ6UGoUj3HP)** — Blues Traveler
 <!-- now-playing:end -->
 
 ### Selected work
