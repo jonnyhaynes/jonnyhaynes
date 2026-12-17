@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[No Presents for Christmas](https://open.spotify.com/track/1UNyNWe03mb3RGZmkcu7lr)** — King Diamond
+> On the turntable: **[Silent Night](https://open.spotify.com/track/0JwszKXBESX7vHaHVruv0n)** — Celldweller
 <!-- now-playing:end -->
 
 ### Selected work
