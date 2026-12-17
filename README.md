@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[3 Kings](https://open.spotify.com/track/2awA4tHY7SFlJZrvgWfdSP)** — Yo Gotti, Fabolous, DJ Khaled
+> On the turntable: **[Adeste, Fideles](https://open.spotify.com/track/7M4T8IOi8hhOWHXYYJT2pu)** — Enya
 <!-- now-playing:end -->
 
 ### Selected work
