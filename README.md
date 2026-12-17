@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[All Again](https://open.spotify.com/track/4Fv459S7bhBGbDHJhICbUy)** — Rose Gray
+> On the turntable: **[Bright Lights, Big City](https://open.spotify.com/track/3A9VSHhgR4XuYF60HvVWWr)** — Keith Richards
 <!-- now-playing:end -->
 
 ### Selected work
