@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Naughty Christmas](https://open.spotify.com/track/0hpnHbsGX2IxrM6u1Fadwa)** — Coral the MerKnight, Travis Orbin, Cris Hodges
+> On the turntable: **[Closure](https://open.spotify.com/track/5ibgjE1JyzIjGmicUQpFkz)** — Thirty Nights
 <!-- now-playing:end -->
 
 ### Selected work
