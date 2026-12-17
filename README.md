@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Go Easy](https://open.spotify.com/track/3SLoSFMLOb9jcMsdgyQnOJ)** — Dua Lipa
+> On the turntable: **[Suzuki](https://open.spotify.com/track/4DuL1odbViQNnk9o1nol5J)** — Fuerza Regida
 <!-- now-playing:end -->
 
 ### Selected work
