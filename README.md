@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Gloria](https://open.spotify.com/track/36iPCjBWFLyqsmx6aWnBIR)** — Hawk Nelson
+> On the turntable: **[The Christmas Song](https://open.spotify.com/track/3LIvL6OHsGWIdOzLz8sv9c)** — Weezer
 <!-- now-playing:end -->
 
 ### Selected work
