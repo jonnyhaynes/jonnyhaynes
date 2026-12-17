@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Little Drummer Boy](https://open.spotify.com/track/22rBktERctuWCLmnV51Td5)** — The Almost
+> On the turntable: **[Gloria](https://open.spotify.com/track/36iPCjBWFLyqsmx6aWnBIR)** — Hawk Nelson
 <!-- now-playing:end -->
 
 ### Selected work
