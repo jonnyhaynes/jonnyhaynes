@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Jako](https://open.spotify.com/track/2MiEtw8UquKvxOwu47oTMu)** — Ladaniva
+> On the turntable: **[Yule Shoot Your Eye Out - Bonus Track](https://open.spotify.com/track/24ZZV8nmMT0TD5jVdkqNhK)** — Fall Out Boy
 <!-- now-playing:end -->
 
 ### Selected work
