@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Christmas Song](https://open.spotify.com/track/3LIvL6OHsGWIdOzLz8sv9c)** — Weezer
+> On the turntable: **[Fool's Holiday](https://open.spotify.com/track/3s44CRFEl7bbZcYoervR3L)** — All Time Low
 <!-- now-playing:end -->
 
 ### Selected work
