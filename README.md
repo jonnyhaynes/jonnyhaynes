@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Ghostface X-mas](https://open.spotify.com/track/7mgv7UKlHR6Mv8DWSDivi7)** — Ghostface Killah
+> On the turntable: **[Christmas Business - Original](https://open.spotify.com/track/77WybfaDx6Bn4RBnoI0tck)** — Chilly Gonzales, Toddla T
 <!-- now-playing:end -->
 
 ### Selected work
