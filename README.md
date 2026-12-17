@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Naughty Christmas](https://open.spotify.com/track/1KuIua691nfs4NgBMr3yA5)** — Lacuna Coil
+> On the turntable: **[Christmassy!](https://open.spotify.com/track/1KMc5CXwEkjklwSqPMQjB1)** — THE BOYZ
 <!-- now-playing:end -->
 
 ### Selected work
