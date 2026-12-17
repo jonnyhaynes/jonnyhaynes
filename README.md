@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Adeste, Fideles](https://open.spotify.com/track/7M4T8IOi8hhOWHXYYJT2pu)** — Enya
+> On the turntable: **[O Come, O Come, Emmanuel](https://open.spotify.com/track/5F5hDTSWayscmTOdR7ON4g)** — Enya
 <!-- now-playing:end -->
 
 ### Selected work
