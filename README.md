@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Day](https://open.spotify.com/track/52fJLPcouUhbUYY8YPjPMg)** — MxPx
+> On the turntable: **[Nothing For Christmas](https://open.spotify.com/track/1HCAnSPPJpEpy89sYLq59t)** — New Found Glory
 <!-- now-playing:end -->
 
 ### Selected work
