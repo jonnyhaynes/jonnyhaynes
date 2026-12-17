@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[TF?](https://open.spotify.com/track/4AUAOxJflfzmblig7NrqGN)** — Don Toliver
+> On the turntable: **[Power Trip](https://open.spotify.com/track/66owIEhGwAjAi2yPmwa2dU)** — JENNIE
 <!-- now-playing:end -->
 
 ### Selected work
