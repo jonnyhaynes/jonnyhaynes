@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Last Christmas](https://open.spotify.com/track/5F7V4tWXV1JqBdgDvvU4bF)** — Jimmy Eat World
+> On the turntable: **[Making Christmas](https://open.spotify.com/track/2W9IyiUawRDws73eD1zsDE)** — Rise Against
 <!-- now-playing:end -->
 
 ### Selected work
