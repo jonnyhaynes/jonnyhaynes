@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Power Trip](https://open.spotify.com/track/66owIEhGwAjAi2yPmwa2dU)** — JENNIE
+> On the turntable: **[Only One](https://open.spotify.com/track/2Df1qZun61Mrj4xo6ndtTy)** — Fcukers
 <!-- now-playing:end -->
 
 ### Selected work
