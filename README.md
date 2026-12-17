@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Electric Worry](https://open.spotify.com/track/7mQgJx5mfCuI6o8elrYCKg)** — Clutch
+> On the turntable: **[Freya](https://open.spotify.com/track/4bye3iPprHz1Z6PDXwBpsk)** — The Sword
 <!-- now-playing:end -->
 
 ### Selected work
