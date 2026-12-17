@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Christmas Without You](https://open.spotify.com/track/4gWpUjTbcwASiRVkJM319B)** — OneRepublic
+> On the turntable: **[Kidnap the Sandy Claws](https://open.spotify.com/track/4IhcTCymItOCN0d8kSLJFo)** — Korn
 <!-- now-playing:end -->
 
 ### Selected work
