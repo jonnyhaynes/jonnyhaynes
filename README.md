@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Suzuki](https://open.spotify.com/track/4DuL1odbViQNnk9o1nol5J)** — Fuerza Regida
+> On the turntable: **[COUNT UP](https://open.spotify.com/track/77er9Mx3nLca8RcfpGrgvv)** — Gunna
 <!-- now-playing:end -->
 
 ### Selected work
