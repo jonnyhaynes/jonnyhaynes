@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmassy!](https://open.spotify.com/track/1KMc5CXwEkjklwSqPMQjB1)** — THE BOYZ
+> On the turntable: **[You're A Mean One, Mr. Grinch](https://open.spotify.com/track/5xQskDSiHQeoebxoprn3HL)** — Tyler, The Creator
 <!-- now-playing:end -->
 
 ### Selected work
