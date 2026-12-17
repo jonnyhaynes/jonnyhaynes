@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Unattained](https://open.spotify.com/track/4JSfNvaV3H7JRwCOhdUTZG)** — Orpheus Blade
+> On the turntable: **[Dirty Lies](https://open.spotify.com/track/7gz0HhE66v6BHQH0XNFBpw)** — Clawfinger
 <!-- now-playing:end -->
 
 ### Selected work
