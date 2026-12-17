@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Last Xmas](https://open.spotify.com/track/6eXsv2NvnF23EFVuvbbjOY)** — Richard Cheese
+> On the turntable: **[No Presents for Christmas](https://open.spotify.com/track/1UNyNWe03mb3RGZmkcu7lr)** — King Diamond
 <!-- now-playing:end -->
 
 ### Selected work
