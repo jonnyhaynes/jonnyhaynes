@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Only One](https://open.spotify.com/track/2Df1qZun61Mrj4xo6ndtTy)** — Fcukers
+> On the turntable: **[All Again](https://open.spotify.com/track/4Fv459S7bhBGbDHJhICbUy)** — Rose Gray
 <!-- now-playing:end -->
 
 ### Selected work
