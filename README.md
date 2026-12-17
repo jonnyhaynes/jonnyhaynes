@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Bright Lights, Big City](https://open.spotify.com/track/3A9VSHhgR4XuYF60HvVWWr)** — Keith Richards
+> On the turntable: **[Electric Worry](https://open.spotify.com/track/7mQgJx5mfCuI6o8elrYCKg)** — Clutch
 <!-- now-playing:end -->
 
 ### Selected work
