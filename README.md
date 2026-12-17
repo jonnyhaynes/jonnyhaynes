@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Business - Original](https://open.spotify.com/track/77WybfaDx6Bn4RBnoI0tck)** — Chilly Gonzales, Toddla T
+> On the turntable: **[3 Kings](https://open.spotify.com/track/2awA4tHY7SFlJZrvgWfdSP)** — Yo Gotti, Fabolous, DJ Khaled
 <!-- now-playing:end -->
 
 ### Selected work
