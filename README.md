@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Break Stuff](https://open.spotify.com/track/5cZqsjVs6MevCnAkasbEOX)** — Limp Bizkit
+> Last on the turntable: **[Wake Up](https://open.spotify.com/track/2QiqwOVUctPRVggO9G1Zs5)** — Rage Against The Machine
 <!-- now-playing:end -->
 
 ### Selected work
