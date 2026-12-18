@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Living On The 110](https://open.spotify.com/track/5x6MLzwruLYyUiaeYct5Io)** — Prophets Of Rage
+> Last on the turntable: **[Break Stuff](https://open.spotify.com/track/5cZqsjVs6MevCnAkasbEOX)** — Limp Bizkit
 <!-- now-playing:end -->
 
 ### Selected work
