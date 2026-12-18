@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Bulls On Parade](https://open.spotify.com/track/0tZ3mElWcr74OOhKEiNz1x)** — Rage Against The Machine
+> On the turntable: **[Cochise](https://open.spotify.com/track/4OCzAGgyWsUKpdWufYywZm)** — Audioslave
 <!-- now-playing:end -->
 
 ### Selected work
