@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[1979](https://open.spotify.com/track/0jiEKj0fXevcv46JXUdcKh)** — The Smashing Pumpkins
+> On the turntable: **[Bulls On Parade](https://open.spotify.com/track/0tZ3mElWcr74OOhKEiNz1x)** — Rage Against The Machine
 <!-- now-playing:end -->
 
 ### Selected work
