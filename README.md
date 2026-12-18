@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Bullet With Butterfly Wings](https://open.spotify.com/track/0KwS7UzjiMQQCRELu6GStg)** — The Smashing Pumpkins
+> On the turntable: **[Living On The 110](https://open.spotify.com/track/5x6MLzwruLYyUiaeYct5Io)** — Prophets Of Rage
 <!-- now-playing:end -->
 
 ### Selected work
