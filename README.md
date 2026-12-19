@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Gom Jabbar](https://open.spotify.com/track/1dZud3NHGAeaEkTmE8lZR7)** — Hans Zimmer
+> On the turntable: **[Jingle Bells - Bass](https://open.spotify.com/track/2ceTja5QWOyt4qMLAcyW0h)** — Basshunter
 <!-- now-playing:end -->
 
 ### Selected work
