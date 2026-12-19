@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Are You With Me - Christmas Mix](https://open.spotify.com/track/1jpHQ0q1plPQme7lm0Blil)** — Lost Frequencies
+> On the turntable: **[Driving Home For Christmas](https://open.spotify.com/track/1R87nOHx4YRvHoiovqZUed)** — Holidayz
 <!-- now-playing:end -->
 
 ### Selected work
