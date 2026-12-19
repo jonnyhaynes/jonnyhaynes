@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Something Magical](https://open.spotify.com/track/58zTIV4DvVzypTKojlczfK)** — Daði Freyr
+> On the turntable: **[Santa Baby](https://open.spotify.com/track/0cM5URUqqQTpJWonmdzF1J)** — Kylie Minogue
 <!-- now-playing:end -->
 
 ### Selected work
