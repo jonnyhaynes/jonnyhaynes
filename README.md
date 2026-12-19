@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Merry Christmas](https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH)** — Ed Sheeran, Elton John
+> Last on the turntable: **[Holly Jolly Christmas](https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ)** — Michael Bublé
 <!-- now-playing:end -->
 
 ### Selected work
