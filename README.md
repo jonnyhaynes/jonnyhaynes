@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Wonderful Time](https://open.spotify.com/track/1wdnIgVKUpEIpNSvhLta3N)** — NOVA WAV, Kelly Rowland
+> On the turntable: **[It's The Most Wonderful Time Of The Year](https://open.spotify.com/track/3PgK2cfCDkKPDjTJIAKb0B)** — Holidayz
 <!-- now-playing:end -->
 
 ### Selected work
