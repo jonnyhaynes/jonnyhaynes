@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Liar](https://open.spotify.com/track/2baom41b0oVnIIh3tR8R4y)** — Silia Kapsis
+> On the turntable: **[Gom Jabbar](https://open.spotify.com/track/1dZud3NHGAeaEkTmE8lZR7)** — Hans Zimmer
 <!-- now-playing:end -->
 
 ### Selected work
