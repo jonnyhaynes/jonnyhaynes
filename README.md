@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Unforgettable](https://open.spotify.com/track/5L8C1PZGCpZf8STcN79H5j)** — Marcus & Martinus
+> On the turntable: **[Always on the run](https://open.spotify.com/track/3BJ0uXKEz9fUxCbZle1rCE)** — ISAAK
 <!-- now-playing:end -->
 
 ### Selected work
