@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Deck The Halls](https://open.spotify.com/track/4E4YRXUc2d917HtEYSr02k)** — Naeleck, Sound Of Legend
+> On the turntable: **[Wonderful Time](https://open.spotify.com/track/1wdnIgVKUpEIpNSvhLta3N)** — NOVA WAV, Kelly Rowland
 <!-- now-playing:end -->
 
 ### Selected work
