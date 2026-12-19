@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/3PIDciSFdrQxSQSihim3hN)** — Mariah Carey
+> On the turntable: **[Stop The Cavalry](https://open.spotify.com/track/2bPQuniBB9x0fRtxDly0kr)** — Jona Lewie
 <!-- now-playing:end -->
 
 ### Selected work
