@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Driving Home for Christmas](https://open.spotify.com/track/3Z3QhZAZpqwZa1phsbQ3JZ)** — Chris Rea
+> On the turntable: **[Merry Christmas](https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH)** — Ed Sheeran, Elton John
 <!-- now-playing:end -->
 
 ### Selected work
