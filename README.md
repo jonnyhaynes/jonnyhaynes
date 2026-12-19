@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Jingle Bells - Bass](https://open.spotify.com/track/2ceTja5QWOyt4qMLAcyW0h)** — Basshunter
+> On the turntable: **[Deck The Halls](https://open.spotify.com/track/4E4YRXUc2d917HtEYSr02k)** — Naeleck, Sound Of Legend
 <!-- now-playing:end -->
 
 ### Selected work
