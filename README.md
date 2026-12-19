@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Always on the run](https://open.spotify.com/track/3BJ0uXKEz9fUxCbZle1rCE)** — ISAAK
+> Last on the turntable: **[Liar](https://open.spotify.com/track/2baom41b0oVnIIh3tR8R4y)** — Silia Kapsis
 <!-- now-playing:end -->
 
 ### Selected work
