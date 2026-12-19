@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Sirius](https://open.spotify.com/track/0hSs4vOZo1OkRiAOoLafrT)** — The Alan Parsons Project
+> On the turntable: **[Step Into Christmas - Remastered 1995](https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT)** — Elton John
 <!-- now-playing:end -->
 
 ### Selected work
