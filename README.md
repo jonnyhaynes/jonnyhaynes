@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Rockin' Around The Christmas Tree](https://open.spotify.com/track/2IyHoHDu7SCvzI59xDop0M)** — dj tani, NØVA
+> On the turntable: **[Joy to the World - Celebration Mix Edit](https://open.spotify.com/track/1cvkEPAvNxXnDK8HF8PBOK)** — Mariah Carey
 <!-- now-playing:end -->
 
 ### Selected work
