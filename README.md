@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Moonlit Floor \(Kiss Me\) - Santa Baby Remix](https://open.spotify.com/track/2Dtev1Evm1XyyTRhb6UaD8)** — LISA
+> On the turntable: **[Sirius](https://open.spotify.com/track/0hSs4vOZo1OkRiAOoLafrT)** — The Alan Parsons Project
 <!-- now-playing:end -->
 
 ### Selected work
