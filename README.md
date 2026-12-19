@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Do They Know It's Christmas? - 1984 Version](https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj)** — Band Aid
+> On the turntable: **[Driving Home for Christmas](https://open.spotify.com/track/3Z3QhZAZpqwZa1phsbQ3JZ)** — Chris Rea
 <!-- now-playing:end -->
 
 ### Selected work
