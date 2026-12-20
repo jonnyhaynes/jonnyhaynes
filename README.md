@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Stop The Cavalry](https://open.spotify.com/track/5QCljyfo7PtOMseAmad07i)** — Desford Colliery Band
+> On the turntable: **[Thank God It's Christmas](https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM)** — Queen
 <!-- now-playing:end -->
 
 ### Selected work
