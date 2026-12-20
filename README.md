@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Guerrilla Radio](https://open.spotify.com/track/1wsRitfRRtWyEapl0q22o8)** — Rage Against The Machine
+> On the turntable: **[Stockholm Syndrome](https://open.spotify.com/track/3ox5lIXRf4r977FsE7JfXs)** — Muse
 <!-- now-playing:end -->
 
 ### Selected work
