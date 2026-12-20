@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Stockholm Syndrome](https://open.spotify.com/track/3ox5lIXRf4r977FsE7JfXs)** — Muse
+> Last on the turntable: **[The Beautiful People](https://open.spotify.com/track/2aIB1CdRRG7YLBu9hNw9nR)** — Marilyn Manson
 <!-- now-playing:end -->
 
 ### Selected work
