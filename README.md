@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Must Be Santa](https://open.spotify.com/track/6JYt9zEHGSbrzfpIai95JG)** — Bob Dylan
+> On the turntable: **[Somethin' Stupid](https://open.spotify.com/track/4e4kc6BOg2CrSHZiGIC0Xi)** — Robbie Williams, Nicole Kidman
 <!-- now-playing:end -->
 
 ### Selected work
