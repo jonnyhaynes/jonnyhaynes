@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Mistletoe and Wine](https://open.spotify.com/track/1pWmD3GQ3TXjOJRdhEpwxc)** — The Darkness
+> On the turntable: **[Wonderful Christmastime - Edited Version / Remastered 2011](https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu)** — Paul McCartney
 <!-- now-playing:end -->
 
 ### Selected work
