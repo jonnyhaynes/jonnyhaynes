@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Santa's Coming for Us](https://open.spotify.com/track/1N1ZpYUJc9fwrqk53FGgWv)** — Sia
+> On the turntable: **[Guerrilla Radio](https://open.spotify.com/track/1wsRitfRRtWyEapl0q22o8)** — Rage Against The Machine
 <!-- now-playing:end -->
 
 ### Selected work
