@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Something Magical](https://open.spotify.com/track/2683oae7hYvN154YDjfJ82)** — Daði Freyr
+> On the turntable: **[Sleigh Ride](https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ)** — The Ronettes
 <!-- now-playing:end -->
 
 ### Selected work
