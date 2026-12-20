@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Where Are You Christmas?](https://open.spotify.com/track/2cMT0WACoPYJmUKcq25uQk)** — The Pretty Reckless
+> On the turntable: **[Shake Up Christmas](https://open.spotify.com/track/1NghHeg0wE32eBYrQBVQXL)** — Train
 <!-- now-playing:end -->
 
 ### Selected work
