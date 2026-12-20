@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[X-M@$](https://open.spotify.com/track/1a8UIPEA1syyBSNhWwRfrY)** — Corey Taylor
+> On the turntable: **[Step Into Christmas - Remastered 1995](https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT)** — Elton John
 <!-- now-playing:end -->
 
 ### Selected work
