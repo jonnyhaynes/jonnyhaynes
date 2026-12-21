@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Kickstart My Heart](https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew)** — Mötley Crüe
+> On the turntable: **[Coming For You](https://open.spotify.com/track/0FLmCEO4OccwwiHxveEpt1)** — The Offspring
 <!-- now-playing:end -->
 
 ### Selected work
