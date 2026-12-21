@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Coming For You](https://open.spotify.com/track/0FLmCEO4OccwwiHxveEpt1)** — The Offspring
+> On the turntable: **[Heaven Knows](https://open.spotify.com/track/1wIKczY9q2RenVCSC4Bpng)** — The Pretty Reckless
 <!-- now-playing:end -->
 
 ### Selected work
