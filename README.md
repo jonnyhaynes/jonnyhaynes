@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Heaven Knows](https://open.spotify.com/track/1wIKczY9q2RenVCSC4Bpng)** — The Pretty Reckless
+> Last on the turntable: **[Runnin' Wild](https://open.spotify.com/track/71fSn6OIF7HnCbgCzOBqpj)** — Airbourne
 <!-- now-playing:end -->
 
 ### Selected work
