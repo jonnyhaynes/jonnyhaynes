@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[All I Want For Christmas Is You](https://open.spotify.com/track/0GeeK6IhQpZnLOoa79oxIU)** — ATC
+> On the turntable: **[Kickstart My Heart](https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew)** — Mötley Crüe
 <!-- now-playing:end -->
 
 ### Selected work
