@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Sad Man's Tongue](https://open.spotify.com/track/21fCmK5CRC78ywhkuc2fSz)** — Volbeat
+> On the turntable: **[Everything Is Alright](https://open.spotify.com/track/6xyiHZgrmXw7sMyYXbXjPV)** — Motion City Soundtrack
 <!-- now-playing:end -->
 
 ### Selected work
