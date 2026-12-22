@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Beating Heart Baby](https://open.spotify.com/track/24efdUt3KGbZ6wnBLp6j2n)** — Head Automatica
+> Last on the turntable: **[Rockin' the Suburbs](https://open.spotify.com/track/5zsePddkJkLpwUzP4YBGMK)** — Ben Folds
 <!-- now-playing:end -->
 
 ### Selected work
