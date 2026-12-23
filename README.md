@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Must Be Santa](https://open.spotify.com/track/6JYt9zEHGSbrzfpIai95JG)** — Bob Dylan
+> On the turntable: **[White Christmas - Spotify Singles - Holiday, Recorded at Air Studios, London](https://open.spotify.com/track/7F9oCEKbqjN99cV5HpvYER)** — George Ezra
 <!-- now-playing:end -->
 
 ### Selected work
