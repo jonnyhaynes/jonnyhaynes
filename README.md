@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Thank God It's Christmas](https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM)** — Queen
+> On the turntable: **[Last Christmas - Remastered](https://open.spotify.com/track/6wn2nmFn3wDuiMldRiuRuL)** — Wham!
 <!-- now-playing:end -->
 
 ### Selected work
