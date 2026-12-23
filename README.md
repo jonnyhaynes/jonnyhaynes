@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Hatching Baby Raptor](https://open.spotify.com/track/3QO9oM3Y1sUnQUtVKHxTgD)** — John Williams
+> On the turntable: **[Welcome To Jurassic Park](https://open.spotify.com/track/7MW1YzseA4CGfrZMBLqQWK)** — John Williams
 <!-- now-playing:end -->
 
 ### Selected work
