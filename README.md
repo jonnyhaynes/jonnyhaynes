@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Welcome To Jurassic Park](https://open.spotify.com/track/7MW1YzseA4CGfrZMBLqQWK)** — John Williams
+> On the turntable: **[A Tree For My Bed](https://open.spotify.com/track/799BZgHYabYSYp7VtpIWcb)** — John Williams
 <!-- now-playing:end -->
 
 ### Selected work
