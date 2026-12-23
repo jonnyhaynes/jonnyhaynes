@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Jingle Bells](https://open.spotify.com/track/7goC8WOGYEVVg2eD51wJIE)** — Sam Ryder
+> On the turntable: **[My Kind Of Present](https://open.spotify.com/track/2rkb8ijsPapKDMEh0cSe8I)** — Meghan Trainor
 <!-- now-playing:end -->
 
 ### Selected work
