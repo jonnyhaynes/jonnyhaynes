@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Ring Out, Solstice Bells - 2003 Remaster](https://open.spotify.com/track/5UPNGmyaxdiGabPu3FzSlm)** — Jethro Tull
+> Last on the turntable: **[Thank God It's Christmas](https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM)** — Queen
 <!-- now-playing:end -->
 
 ### Selected work
