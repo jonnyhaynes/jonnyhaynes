@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Last Christmas - Remastered](https://open.spotify.com/track/6wn2nmFn3wDuiMldRiuRuL)** — Wham!
+> Last on the turntable: **[Sleigh Ride](https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ)** — The Ronettes
 <!-- now-playing:end -->
 
 ### Selected work
