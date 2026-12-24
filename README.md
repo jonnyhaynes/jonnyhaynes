@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Mistletoe and Wine](https://open.spotify.com/track/1pWmD3GQ3TXjOJRdhEpwxc)** — The Darkness
+> On the turntable: **[Mary's Boy Child / Oh My Lord](https://open.spotify.com/track/6resBlGseVzmq56zkIvLWm)** — Boney M.
 <!-- now-playing:end -->
 
 ### Selected work
