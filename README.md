@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Long Way Home](https://open.spotify.com/track/6YG4gGjVGf2IzNmxZUOLsV)** — Jamie Miller
+> On the turntable: **[Doomsday Blue](https://open.spotify.com/track/7qiEoVlFjb3KaytT2zgK1g)** — Bambie Thug
 <!-- now-playing:end -->
 
 ### Selected work
