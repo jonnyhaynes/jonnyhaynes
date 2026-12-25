@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Winter Wonderland](https://open.spotify.com/track/4TuOd5nZhgmGsLTGFr3pbl)** — Darlene Love
+> On the turntable: **[Please Come Home for Christmas - 2013 Remaster](https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC)** — Eagles
 <!-- now-playing:end -->
 
 ### Selected work
