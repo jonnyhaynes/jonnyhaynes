@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[White Christmas \(with Shania Twain\)](https://open.spotify.com/track/0zLmRVBlZJ3IJTkChSXkBp)** — Michael Bublé, Shania Twain
+> On the turntable: **[Here Comes Santa Claus \(Right Down Santa Claus Lane\) - 1947 Version](https://open.spotify.com/track/25leEEaz1gIpp7o21Fqyjo)** — Gene Autry
 <!-- now-playing:end -->
 
 ### Selected work
