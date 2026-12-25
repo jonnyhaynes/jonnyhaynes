@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Choosin' Texas](https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN)** — Ella Langley
+> On the turntable: **[Man I Need](https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX)** — Olivia Dean
 <!-- now-playing:end -->
 
 ### Selected work
