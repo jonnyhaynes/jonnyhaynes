@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Doomsday Blue](https://open.spotify.com/track/7qiEoVlFjb3KaytT2zgK1g)** — Bambie Thug
+> Last on the turntable: **[la noia](https://open.spotify.com/track/49R1F3rIdSzuPk7AcHi6d1)** — Angelina Mango
 <!-- now-playing:end -->
 
 ### Selected work
