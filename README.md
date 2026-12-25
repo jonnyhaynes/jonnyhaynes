@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Please Come Home for Christmas - 2013 Remaster](https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC)** — Eagles
+> On the turntable: **[Santa Baby](https://open.spotify.com/track/4qttsCP0AFbjGUrxTOOL4t)** — Me First and the Gimme Gimmes
 <!-- now-playing:end -->
 
 ### Selected work
