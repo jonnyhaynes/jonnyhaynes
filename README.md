@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Christmas Isn't Canceled \(Just You\)](https://open.spotify.com/track/4zHDuDQx8dcWVmVVtyIzRO)** — Kelly Clarkson
+> On the turntable: **[White Christmas \(with Shania Twain\)](https://open.spotify.com/track/0zLmRVBlZJ3IJTkChSXkBp)** — Michael Bublé, Shania Twain
 <!-- now-playing:end -->
 
 ### Selected work
