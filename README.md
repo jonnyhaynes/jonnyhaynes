@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Xmas Time of the Year](https://open.spotify.com/track/4O4eusrM8djmOn91VqOqeV)** — Green Day
+> On the turntable: **[Christmas Isn't Canceled \(Just You\)](https://open.spotify.com/track/4zHDuDQx8dcWVmVVtyIzRO)** — Kelly Clarkson
 <!-- now-playing:end -->
 
 ### Selected work
