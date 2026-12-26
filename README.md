@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Night Whispers & Shining Lights](https://open.spotify.com/track/38uBpv9HZwZf93FJNY3eEi)** — Soilwork
+> On the turntable: **[The Terror](https://open.spotify.com/track/2AhaxVHsIEJXXrAtHpLsty)** — Trivium
 <!-- now-playing:end -->
 
 ### Selected work
