@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[We Wish You A Merry Christmas](https://open.spotify.com/track/7fu9Qxb3dloPFtIDAlmPRx)** — Pentatonix
+> On the turntable: **[Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg)** — Dean Martin
 <!-- now-playing:end -->
 
 ### Selected work
