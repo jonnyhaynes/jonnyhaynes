@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[They Walk the Night](https://open.spotify.com/track/4uLWJY19BYEBGhJGmvUUVb)** — DOWN
+> On the turntable: **[Crazy Train - Live From Back To The Beginning](https://open.spotify.com/track/2Axfi7NwQdSwJJnFbvHDsP)** — Ozzy Osbourne
 <!-- now-playing:end -->
 
 ### Selected work
