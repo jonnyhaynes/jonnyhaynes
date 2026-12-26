@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Devil's Bleeding Crown](https://open.spotify.com/track/3TjQAc2PzWzlSDrnq61J1y)** — Volbeat
+> On the turntable: **[They Walk the Night](https://open.spotify.com/track/4uLWJY19BYEBGhJGmvUUVb)** — DOWN
 <!-- now-playing:end -->
 
 ### Selected work
