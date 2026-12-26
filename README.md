@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Chop Suey!](https://open.spotify.com/track/2DlHlPMa4M17kufBvI2lEN)** — System Of A Down
+> On the turntable: **[Dragula](https://open.spotify.com/track/6Nm8h73ycDG2saCnZV8poF)** — Rob Zombie
 <!-- now-playing:end -->
 
 ### Selected work
