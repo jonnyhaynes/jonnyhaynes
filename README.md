@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The Terror](https://open.spotify.com/track/2AhaxVHsIEJXXrAtHpLsty)** — Trivium
+> On the turntable: **[Sonne](https://open.spotify.com/track/3gVhsZtseYtY1fMuyYq06F)** — Rammstein
 <!-- now-playing:end -->
 
 ### Selected work
