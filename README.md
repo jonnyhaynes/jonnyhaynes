@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Hell At Night \(feat. Ella Langley\)](https://open.spotify.com/track/3pAVk6Ydn0dcGpG8gDyxSJ)** — BigXthaPlug, Ella Langley
+> On the turntable: **[Wake Up](https://open.spotify.com/track/2QiqwOVUctPRVggO9G1Zs5)** — Rage Against The Machine
 <!-- now-playing:end -->
 
 ### Selected work
