@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Deutschland](https://open.spotify.com/track/2bPGTMB5sFfFYQ2YvSmup0)** — Rammstein
+> On the turntable: **[The Devil's Bleeding Crown](https://open.spotify.com/track/3TjQAc2PzWzlSDrnq61J1y)** — Volbeat
 <!-- now-playing:end -->
 
 ### Selected work
