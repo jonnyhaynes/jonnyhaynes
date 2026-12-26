@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Little Saint Nick - 1991 Remix](https://open.spotify.com/track/5xlS0QkVrSH7ssEbBgBzbM)** — The Beach Boys
+> On the turntable: **[2000 Miles - 2007 Remaster](https://open.spotify.com/track/5wTM2Bm8phDwHAuOsfBwhU)** — Pretenders
 <!-- now-playing:end -->
 
 ### Selected work
