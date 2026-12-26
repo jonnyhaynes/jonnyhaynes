@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Whiskey In The Jar](https://open.spotify.com/track/2R6UrJ8uWbSIiHWmvRQvN8)** — Metallica
+> On the turntable: **[Dance Macabre](https://open.spotify.com/track/4pIKFpwflOdhYNIRmPTj3E)** — Ghost
 <!-- now-playing:end -->
 
 ### Selected work
