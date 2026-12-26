@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Sonne](https://open.spotify.com/track/3gVhsZtseYtY1fMuyYq06F)** — Rammstein
+> On the turntable: **[I Only Wanna Be With You](https://open.spotify.com/track/6rhN8Bmix0cgtiSkCb5MB5)** — Volbeat
 <!-- now-playing:end -->
 
 ### Selected work
