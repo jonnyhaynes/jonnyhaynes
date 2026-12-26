@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Devil Is Fine X Carpenter Brut](https://open.spotify.com/track/7GPGwNofhNWD3EEOnBd30I)** — Zeal & Ardor, Carpenter Brut
+> On the turntable: **[Deutschland](https://open.spotify.com/track/2bPGTMB5sFfFYQ2YvSmup0)** — Rammstein
 <!-- now-playing:end -->
 
 ### Selected work
