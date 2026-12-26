@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Merciful Fate](https://open.spotify.com/track/3JfJu6yOI5bigOiW4g9NMk)** — DOWN, King Diamond
+> Last on the turntable: **[Carrion - Live at the Sydney Opera House](https://open.spotify.com/track/5njl2JA75t5s9swbIzYE2u)** — Parkway Drive
 <!-- now-playing:end -->
 
 ### Selected work
