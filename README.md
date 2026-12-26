@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Crazy Train - Live From Back To The Beginning](https://open.spotify.com/track/2Axfi7NwQdSwJJnFbvHDsP)** — Ozzy Osbourne
+> On the turntable: **[Let The Good Times Roll \(feat. The Offspring\)](https://open.spotify.com/track/3Y9brMHuHhXmvXN1xjUle6)** — Electric Callboy, The Offspring
 <!-- now-playing:end -->
 
 ### Selected work
