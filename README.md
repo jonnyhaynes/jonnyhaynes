@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Dragula](https://open.spotify.com/track/6Nm8h73ycDG2saCnZV8poF)** — Rob Zombie
+> On the turntable: **[Night Whispers & Shining Lights](https://open.spotify.com/track/38uBpv9HZwZf93FJNY3eEi)** — Soilwork
 <!-- now-playing:end -->
 
 ### Selected work
