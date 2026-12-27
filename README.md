@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Where Are You Christmas?](https://open.spotify.com/track/2cMT0WACoPYJmUKcq25uQk)** — The Pretty Reckless
+> On the turntable: **[Peacefield - Live from Mexico City](https://open.spotify.com/track/6oNUp7KOdimjWb1kvNvp98)** — Ghost
 <!-- now-playing:end -->
 
 ### Selected work
