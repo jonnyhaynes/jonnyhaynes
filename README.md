@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Wasted Lands](https://open.spotify.com/track/758slc35vXuBj1P0aDoomV)** — Clutch
+> Last on the turntable: **[The Edge of Perfection](https://open.spotify.com/track/3Oy9YSFIdftmDPq0LT8VTK)** — Anthrax
 <!-- now-playing:end -->
 
 ### Selected work
