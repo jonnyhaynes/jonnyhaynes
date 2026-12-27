@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Rats - Live from Mexico City](https://open.spotify.com/track/38yD6J68nWy9fn8nlTPhVg)** — Ghost
+> On the turntable: **[Mummy Dust - Live from Mexico City](https://open.spotify.com/track/3w1Rej9NWquz0iU9ALejrr)** — Ghost
 <!-- now-playing:end -->
 
 ### Selected work
