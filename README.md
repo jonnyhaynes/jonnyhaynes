@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Monstrance Clock - Live from Mexico City](https://open.spotify.com/track/3FgFCDOnnJevxTIkennkkJ)** — Ghost
+> On the turntable: **[The Myth](https://open.spotify.com/track/3TkEc9CQw9CgHMtXEHEhKD)** — DOWN
 <!-- now-playing:end -->
 
 ### Selected work
