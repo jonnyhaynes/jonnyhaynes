@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Umbra - Live from Mexico City](https://open.spotify.com/track/4QGisyKPbKNq9V48X7Nknw)** — Ghost
+> On the turntable: **[Rats - Live from Mexico City](https://open.spotify.com/track/38yD6J68nWy9fn8nlTPhVg)** — Ghost
 <!-- now-playing:end -->
 
 ### Selected work
