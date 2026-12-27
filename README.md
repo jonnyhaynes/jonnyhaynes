@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Majesty - Live from Mexico City](https://open.spotify.com/track/5CUNOiEwQHsihmfC9Vq37P)** — Ghost
+> On the turntable: **[Peacefield - Live from Mexico City](https://open.spotify.com/track/6oNUp7KOdimjWb1kvNvp98)** — Ghost
 <!-- now-playing:end -->
 
 ### Selected work
