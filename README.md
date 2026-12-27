@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Cirice - Live from Mexico City](https://open.spotify.com/track/59sdiVbnGQuP8Zj6iwCTtu)** — Ghost
+> On the turntable: **[Satan Prayer - Live from Mexico City](https://open.spotify.com/track/3vsEcRdxXCnM7oAQP2pyFW)** — Ghost
 <!-- now-playing:end -->
 
 ### Selected work
