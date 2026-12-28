@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Letter To Myself \(feat. Frank Turner\)](https://open.spotify.com/track/2lsaiqpiJY0hVX4PtcyvqT)** — The Lottery Winners, Frank Turner
+> On the turntable: **[Supermassive Black Hole](https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9)** — Muse
 <!-- now-playing:end -->
 
 ### Selected work
