@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[The Edge of Perfection](https://open.spotify.com/track/3Oy9YSFIdftmDPq0LT8VTK)** — Anthrax
+> Last on the turntable: **[Ride The Lightning - Remastered](https://open.spotify.com/track/4d50VgYqfw1Rd0knRRL3qv)** — Metallica
 <!-- now-playing:end -->
 
 ### Selected work
