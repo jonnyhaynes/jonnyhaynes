@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Babydoll](https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard)** — Jamie Miller
+> On the turntable: **[Stop The Wedding!](https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8)** — Ashe
 <!-- now-playing:end -->
 
 ### Selected work
