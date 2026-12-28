@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Ride The Lightning - Remastered](https://open.spotify.com/track/4d50VgYqfw1Rd0knRRL3qv)** — Metallica
+> On the turntable: **[Electric Worry](https://open.spotify.com/track/7mQgJx5mfCuI6o8elrYCKg)** — Clutch
 <!-- now-playing:end -->
 
 ### Selected work
