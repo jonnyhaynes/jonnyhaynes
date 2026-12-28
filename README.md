@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Boston](https://open.spotify.com/track/2QihEF7BIfPCJjkB0c4Rrv)** — STELLA LEFTY
+> On the turntable: **[Letter To Myself \(feat. Frank Turner\)](https://open.spotify.com/track/2lsaiqpiJY0hVX4PtcyvqT)** — The Lottery Winners, Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
