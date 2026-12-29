@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Fly By Night](https://open.spotify.com/track/54TaGh2JKs1pO9daXNXI5q)** — Rush
+> On the turntable: **[Subdivisions](https://open.spotify.com/track/0Z0s6dw0zw2ENU1gVjlLV6)** — Rush
 <!-- now-playing:end -->
 
 ### Selected work
