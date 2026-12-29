@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Learned My Lesson](https://open.spotify.com/track/5IsBEOZeJ3B2BLNXTDmXls)** — Super Sometimes
+> On the turntable: **[Thunderstruck](https://open.spotify.com/track/57bgtoPSgt236HzfBOd8kj)** — AC/DC
 <!-- now-playing:end -->
 
 ### Selected work
