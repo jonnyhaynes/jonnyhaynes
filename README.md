@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Closer To The Heart](https://open.spotify.com/track/4u3oXuVeOGoByIMz9pnOKf)** — Rush
+> Last on the turntable: **[Closer To The Heart](https://open.spotify.com/track/4u3oXuVeOGoByIMz9pnOKf)** — Rush
 <!-- now-playing:end -->
 
 ### Selected work
