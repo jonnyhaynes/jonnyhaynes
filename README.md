@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Zombie](https://open.spotify.com/track/3MWnkk6VCIuaqaRkqKUehB)** — YUNGBLUD, The Smashing Pumpkins
+> On the turntable: **[Tear It Down](https://open.spotify.com/track/4zFgQtdmqut5DWfo63DQ5S)** — Greta Van Fleet
 <!-- now-playing:end -->
 
 ### Selected work
