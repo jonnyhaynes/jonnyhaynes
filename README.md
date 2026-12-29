@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Girl From The Record Shop](https://open.spotify.com/track/7fNoMRdH1VfWtiHLhebVJL)** — Frank Turner
+> On the turntable: **[Edin](https://open.spotify.com/track/2ke0JieG5ZSc0hP7xouNeR)** — The Smashing Pumpkins
 <!-- now-playing:end -->
 
 ### Selected work
