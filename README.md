@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Babydoll](https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard)** — Jamie Miller
+> On the turntable: **[Pull Me Under](https://open.spotify.com/track/5CPXR6lDTvngxtmMZxnWmC)** — Dream Theater
 <!-- now-playing:end -->
 
 ### Selected work
