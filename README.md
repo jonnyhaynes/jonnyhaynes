@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Blackout](https://open.spotify.com/track/5jQsvSuvkLmnx54DidiSZ5)** — Frank Turner
+> On the turntable: **[Learned My Lesson](https://open.spotify.com/track/5IsBEOZeJ3B2BLNXTDmXls)** — Super Sometimes
 <!-- now-playing:end -->
 
 ### Selected work
