@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Your Ghost Again](https://open.spotify.com/track/0QPNizbrSaI72kjEONXx9E)** — Mastodon
+> On the turntable: **[Punches](https://open.spotify.com/track/7l7DQQ7liMPjr5gBRG0LJP)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
