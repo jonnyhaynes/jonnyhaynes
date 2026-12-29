@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Subdivisions](https://open.spotify.com/track/0Z0s6dw0zw2ENU1gVjlLV6)** — Rush
+> On the turntable: **[Red Barchetta](https://open.spotify.com/track/6UGHk2cmbDC1oidVjXcCKo)** — Rush
 <!-- now-playing:end -->
 
 ### Selected work
