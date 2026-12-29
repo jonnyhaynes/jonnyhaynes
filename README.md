@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Renegades Of Funk](https://open.spotify.com/track/5YBVDvTSSSiqv7KZDeUlXA)** — Rage Against The Machine
+> On the turntable: **[Don't Stop Me Now](https://open.spotify.com/track/1NHWG8zxSEypSRF3UufrnO)** — Queen
 <!-- now-playing:end -->
 
 ### Selected work
