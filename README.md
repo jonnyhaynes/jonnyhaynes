@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Thunderstruck](https://open.spotify.com/track/57bgtoPSgt236HzfBOd8kj)** — AC/DC
+> On the turntable: **[Babydoll](https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard)** — Jamie Miller
 <!-- now-playing:end -->
 
 ### Selected work
