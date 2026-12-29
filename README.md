@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Don't Stop Me Now](https://open.spotify.com/track/1NHWG8zxSEypSRF3UufrnO)** — Queen
+> On the turntable: **[Blackout](https://open.spotify.com/track/5jQsvSuvkLmnx54DidiSZ5)** — Frank Turner
 <!-- now-playing:end -->
 
 ### Selected work
