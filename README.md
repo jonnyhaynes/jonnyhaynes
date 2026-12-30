@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Word Up!](https://open.spotify.com/track/1pHPpLVH2XEN0xYRoQs4wq)** — Korn
+> Last on the turntable: **[Deutschland](https://open.spotify.com/track/2bPGTMB5sFfFYQ2YvSmup0)** — Rammstein
 <!-- now-playing:end -->
 
 ### Selected work
