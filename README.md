@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Merry Christmas Everyone - Techno Remix](https://open.spotify.com/track/0nyfReGPFctHHOF3TO3Bde)** — KUPID, ExtraGirl
+> On the turntable: **[Nikolaus](https://open.spotify.com/track/6ad7ygXdHtSE88j06tuPUz)** — Maph, Laurenz, LAYRZ
 <!-- now-playing:end -->
 
 ### Selected work
