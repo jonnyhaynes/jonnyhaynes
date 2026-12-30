@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Car Crash](https://open.spotify.com/track/5T7lbdtvIk9S1gEo0jCW4U)** — The Reytons
+> On the turntable: **[Mimesis](https://open.spotify.com/track/0nLkVbVlIYIPsCTUYYiOuu)** — Fontaines D.C.
 <!-- now-playing:end -->
 
 ### Selected work
