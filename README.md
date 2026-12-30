@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Home Alone \(with Marnik\)](https://open.spotify.com/track/7zyvQ8sb72g4RuwBpcuGUP)** — Naeleck, Vini Vici, Marnik
+> On the turntable: **[All I Want For Christmas Is You - Techno Remix](https://open.spotify.com/track/5s6vmYZcdjmUMIRPPGBrms)** — KUPID, Medusa
 <!-- now-playing:end -->
 
 ### Selected work
