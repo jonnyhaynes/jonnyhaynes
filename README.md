@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Vois sur ton chemin - Techno Mix](https://open.spotify.com/track/31nfdEooLEq7dn3UMcIeB5)** — BENNETT
+> On the turntable: **[Hysteria](https://open.spotify.com/track/0knbMPVHpFbsx38pLoYSRs)** — Muse
 <!-- now-playing:end -->
 
 ### Selected work
