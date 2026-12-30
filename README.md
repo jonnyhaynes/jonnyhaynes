@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Mimesis](https://open.spotify.com/track/0nLkVbVlIYIPsCTUYYiOuu)** — Fontaines D.C.
+> On the turntable: **[Merry Christmas Everyone - Techno Remix](https://open.spotify.com/track/0nyfReGPFctHHOF3TO3Bde)** — KUPID, ExtraGirl
 <!-- now-playing:end -->
 
 ### Selected work
