@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[3 Haselnüsse](https://open.spotify.com/track/38XziJOR1OFb4fJ44IUrX1)** — Jaques Raupé, Felix Harrer
+> Last on the turntable: **[Carol Of The Bells - Techno Remix](https://open.spotify.com/track/2aWAehiL543jcM7A3LbJRP)** — Sandëro, Carl Lazy
 <!-- now-playing:end -->
 
 ### Selected work
