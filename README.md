@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Nikolaus](https://open.spotify.com/track/6ad7ygXdHtSE88j06tuPUz)** — Maph, Laurenz, LAYRZ
+> On the turntable: **[Home Alone \(with Marnik\)](https://open.spotify.com/track/7zyvQ8sb72g4RuwBpcuGUP)** — Naeleck, Vini Vici, Marnik
 <!-- now-playing:end -->
 
 ### Selected work
