@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[I'm Yours / Over The Rainbow / One Love \(People Get Ready\) / Three Little Birds - Live](https://open.spotify.com/track/0k9x2297BLH1KQVtK9i8Sf)** — Straight No Chaser
+> Last on the turntable: **[Fix You](https://open.spotify.com/track/071wmdZJxlDspBpKNtV0HL)** — Straight No Chaser
 <!-- now-playing:end -->
 
 ### Selected work
