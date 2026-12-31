@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Run Away With Me](https://open.spotify.com/track/3rLLDjCJ9JllYvwUKfd3vW)** — Carly Rae Jepsen
+> On the turntable: **[Dracula \(with JENNIE\)](https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM)** — Tame Impala, JENNIE
 <!-- now-playing:end -->
 
 ### Selected work
