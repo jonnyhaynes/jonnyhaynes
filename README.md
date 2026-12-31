@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Hung Up](https://open.spotify.com/track/3850dYVgOFIXJh5U4BFEWH)** — Madonna
+> On the turntable: **[Since U Been Gone](https://open.spotify.com/track/3xrn9i8zhNZsTtcoWgQEAd)** — Kelly Clarkson
 <!-- now-playing:end -->
 
 ### Selected work
