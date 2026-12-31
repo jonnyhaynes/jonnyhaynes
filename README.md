@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Smalltown Boy](https://open.spotify.com/track/5vmRQ3zELMLUQPo2FLQ76x)** — Bronski Beat
+> On the turntable: **[I Gotta Feeling](https://open.spotify.com/track/4kLLWz7srcuLKA7Et40PQR)** — Black Eyed Peas
 <!-- now-playing:end -->
 
 ### Selected work
