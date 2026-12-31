@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Poker Face](https://open.spotify.com/track/5R8dQOPq8haW94K7mgERlO)** — Lady Gaga
+> On the turntable: **[Smalltown Boy](https://open.spotify.com/track/5vmRQ3zELMLUQPo2FLQ76x)** — Bronski Beat
 <!-- now-playing:end -->
 
 ### Selected work
