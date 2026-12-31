@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Carol of the Bells - Techno Mix Version](https://open.spotify.com/track/1rxC6JwiQSAAa3rmQhxe4O)** — Igzistance, HOZONE, Classical Techno
+> On the turntable: **[Lullaby](https://open.spotify.com/track/2d0p9Mbfja6rfzKtAbQLqP)** — Naeleck, MRYN
 <!-- now-playing:end -->
 
 ### Selected work
