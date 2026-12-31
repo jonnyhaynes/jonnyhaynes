@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Fix You](https://open.spotify.com/track/071wmdZJxlDspBpKNtV0HL)** — Straight No Chaser
+> On the turntable: **[Run Away With Me](https://open.spotify.com/track/3rLLDjCJ9JllYvwUKfd3vW)** — Carly Rae Jepsen
 <!-- now-playing:end -->
 
 ### Selected work
