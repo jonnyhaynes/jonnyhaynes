@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Santa Claus Is Coming To Town](https://open.spotify.com/track/1j7ga3D4fG4bmkPWfbug3f)** — Primeshock
+> On the turntable: **[Last Christmas \(Techno Remix\)](https://open.spotify.com/track/08pdzCNoar1wupOBsBF7zZ)** — Gabriel Wittner, YRIQUE, Roman Messer
 <!-- now-playing:end -->
 
 ### Selected work
