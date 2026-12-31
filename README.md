@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Gangsta's Paradise](https://open.spotify.com/track/1DIXPcTDzTj8ZMHt3PDt8p)** — Coolio, L.V.
+> On the turntable: **[yes, and?](https://open.spotify.com/track/7gaA3wERFkFkgivjwbSvkG)** — Ariana Grande
 <!-- now-playing:end -->
 
 ### Selected work
