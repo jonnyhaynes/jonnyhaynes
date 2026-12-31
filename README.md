@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Flowers - Sunship Radio Edit](https://open.spotify.com/track/1IqANTbvKLojRoomq685LA)** — Sweet Female Attitude, Sunship
+> On the turntable: **[Millionaire](https://open.spotify.com/track/5dAauIxGC3TyZRGIsOwWDu)** — Kelis, André 3000
 <!-- now-playing:end -->
 
 ### Selected work
