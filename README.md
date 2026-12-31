@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Ecuador](https://open.spotify.com/track/2J2yW5QdfurmQDyYGM4Ctl)** — WESCALATIE, The Infamous
+> On the turntable: **[Wonderful Christmastime \(feat. Paul McCartney\)](https://open.spotify.com/track/350dKuaTL6W8WBb7bp3EnV)** — Straight No Chaser, Paul McCartney
 <!-- now-playing:end -->
 
 ### Selected work
