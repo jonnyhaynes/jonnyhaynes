@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[More Than A Woman - SG's Paradise Edit](https://open.spotify.com/track/0L3XCv9i9IHs8cJEVhsJ3J)** — Bee Gees, SG Lewis
+> On the turntable: **[Hung Up](https://open.spotify.com/track/3850dYVgOFIXJh5U4BFEWH)** — Madonna
 <!-- now-playing:end -->
 
 ### Selected work
