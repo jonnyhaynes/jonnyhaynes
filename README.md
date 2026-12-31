@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[3 Haselnüsse - Sped Up](https://open.spotify.com/track/09TsDjarDPik5JdSJ9dxun)** — Jaques Raupé, Felix Harrer
+> On the turntable: **[Carol of the Bells - Techno Mix Version](https://open.spotify.com/track/1rxC6JwiQSAAa3rmQhxe4O)** — Igzistance, HOZONE, Classical Techno
 <!-- now-playing:end -->
 
 ### Selected work
