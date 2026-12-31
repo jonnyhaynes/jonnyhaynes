@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[No Scrubs](https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs)** — TLC
+> Last on the turntable: **[The Days - NOTION Remix](https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8)** — Chrystal, NOTION
 <!-- now-playing:end -->
 
 ### Selected work
