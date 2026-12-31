@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[yes, and?](https://open.spotify.com/track/7gaA3wERFkFkgivjwbSvkG)** — Ariana Grande
+> On the turntable: **[In Da Club](https://open.spotify.com/track/7iL6o9tox1zgHpKUfh9vuC)** — 50 Cent
 <!-- now-playing:end -->
 
 ### Selected work
