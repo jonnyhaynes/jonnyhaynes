@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Lullaby](https://open.spotify.com/track/2d0p9Mbfja6rfzKtAbQLqP)** — Naeleck, MRYN
+> On the turntable: **[Ecuador](https://open.spotify.com/track/2J2yW5QdfurmQDyYGM4Ctl)** — WESCALATIE, The Infamous
 <!-- now-playing:end -->
 
 ### Selected work
