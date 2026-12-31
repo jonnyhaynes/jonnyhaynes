@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Gotta Feeling](https://open.spotify.com/track/4kLLWz7srcuLKA7Et40PQR)** — Black Eyed Peas
+> On the turntable: **[Calm Down \(with Selena Gomez\)](https://open.spotify.com/track/0WtM2NBVQNNJLh6scP13H8)** — Rema, Selena Gomez
 <!-- now-playing:end -->
 
 ### Selected work
