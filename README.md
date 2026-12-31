@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Millionaire](https://open.spotify.com/track/5dAauIxGC3TyZRGIsOwWDu)** — Kelis, André 3000
+> On the turntable: **[Talk of the Town](https://open.spotify.com/track/0Y2QAFRdkzrNAJDPJ5lATF)** — Fred again.., Sammy Virji, Reggie
 <!-- now-playing:end -->
 
 ### Selected work
