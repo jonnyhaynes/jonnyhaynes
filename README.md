@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Wonderful Christmastime \(feat. Paul McCartney\)](https://open.spotify.com/track/350dKuaTL6W8WBb7bp3EnV)** — Straight No Chaser, Paul McCartney
+> On the turntable: **[We Three Kings](https://open.spotify.com/track/3HeCeUTfFsMg9QKfbW0772)** — Straight No Chaser
 <!-- now-playing:end -->
 
 ### Selected work
