@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Talk To You \(ft. 54 Ultra\)](https://open.spotify.com/track/0kl6Ozan3fuUdCl6TlB15v)** — ANOTR, 54 Ultra
+> On the turntable: **[Training Season](https://open.spotify.com/track/6Qb7YsAqH4wWFUMbGsCpap)** — Dua Lipa
 <!-- now-playing:end -->
 
 ### Selected work
