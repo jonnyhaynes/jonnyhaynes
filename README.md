@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Talk of the Town](https://open.spotify.com/track/0Y2QAFRdkzrNAJDPJ5lATF)** — Fred again.., Sammy Virji, Reggie
+> On the turntable: **[Afterglow](https://open.spotify.com/track/6LW3Z1GqbL78TIjfDyg4zp)** — Wilkinson, Becky Hill
 <!-- now-playing:end -->
 
 ### Selected work
