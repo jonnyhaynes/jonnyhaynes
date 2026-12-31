@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Abracadabra](https://open.spotify.com/track/5ZLUm9eab8y3tqQ1OhQSHI)** — Lady Gaga
+> On the turntable: **[Dai Dai](https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL)** — Shakira, Burna Boy
 <!-- now-playing:end -->
 
 ### Selected work
