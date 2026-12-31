@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Last Christmas](https://open.spotify.com/track/4rXJf4YsU15kyNAMzpxSZF)** — Luca Testa, UMC
+> On the turntable: **[Santa Claus Is Coming To Town](https://open.spotify.com/track/1j7ga3D4fG4bmkPWfbug3f)** — Primeshock
 <!-- now-playing:end -->
 
 ### Selected work
