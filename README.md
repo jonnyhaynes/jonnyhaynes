@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[I Wanna Dance with Somebody \(Who Loves Me\)](https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj)** — Whitney Houston
+> On the turntable: **[Firework](https://open.spotify.com/track/4TVuirwgzxe9fWRBoWtPpq)** — Katy Perry
 <!-- now-playing:end -->
 
 ### Selected work
