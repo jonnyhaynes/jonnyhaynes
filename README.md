@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Party In The U.S.A.](https://open.spotify.com/track/3E7dfMvvCLUddWissuqMwr)** — Miley Cyrus
+> On the turntable: **[12 to 12](https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W)** — sombr
 <!-- now-playing:end -->
 
 ### Selected work
