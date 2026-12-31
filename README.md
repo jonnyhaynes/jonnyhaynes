@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[No Broke Boys](https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj)** — Disco Lines, Tinashe
+> On the turntable: **[Flowers - Sunship Radio Edit](https://open.spotify.com/track/1IqANTbvKLojRoomq685LA)** — Sweet Female Attitude, Sunship
 <!-- now-playing:end -->
 
 ### Selected work
