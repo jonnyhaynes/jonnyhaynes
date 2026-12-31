@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[In Da Club](https://open.spotify.com/track/7iL6o9tox1zgHpKUfh9vuC)** — 50 Cent
+> On the turntable: **[More Than A Woman - SG's Paradise Edit](https://open.spotify.com/track/0L3XCv9i9IHs8cJEVhsJ3J)** — Bee Gees, SG Lewis
 <!-- now-playing:end -->
 
 ### Selected work
