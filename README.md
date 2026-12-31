@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[brand new chanel$](https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2)** — Slayyyter
+> On the turntable: **[We Found Love](https://open.spotify.com/track/6qn9YLKt13AGvpq9jfO8py)** — Rihanna, Calvin Harris
 <!-- now-playing:end -->
 
 ### Selected work
