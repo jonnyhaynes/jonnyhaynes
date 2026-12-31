@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Training Season](https://open.spotify.com/track/6Qb7YsAqH4wWFUMbGsCpap)** — Dua Lipa
+> On the turntable: **[brand new chanel$](https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2)** — Slayyyter
 <!-- now-playing:end -->
 
 ### Selected work
