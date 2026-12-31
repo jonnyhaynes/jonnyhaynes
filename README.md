@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Housewife](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0)** — Tate McRae
+> On the turntable: **[Talk To You \(ft. 54 Ultra\)](https://open.spotify.com/track/0kl6Ozan3fuUdCl6TlB15v)** — ANOTR, 54 Ultra
 <!-- now-playing:end -->
 
 ### Selected work
