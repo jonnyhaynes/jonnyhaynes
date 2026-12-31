@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[We Found Love](https://open.spotify.com/track/6qn9YLKt13AGvpq9jfO8py)** — Rihanna, Calvin Harris
+> On the turntable: **[I Wanna Dance with Somebody \(Who Loves Me\)](https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj)** — Whitney Houston
 <!-- now-playing:end -->
 
 ### Selected work
