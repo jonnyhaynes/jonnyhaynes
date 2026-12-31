@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The 12 Days of Christmas - Live](https://open.spotify.com/track/4l2Ugm2j6k4wnp7U05vEVH)** — Straight No Chaser
+> On the turntable: **[Shut up and Dance](https://open.spotify.com/track/4Q4G6wehDTKF8iHFC7L5pT)** — Straight No Chaser
 <!-- now-playing:end -->
 
 ### Selected work
