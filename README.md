@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[CHANEL](https://open.spotify.com/track/4VxTzYm00mg82MuoT35Ja7)** — Tyla
+> On the turntable: **[Blinding Lights](https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b)** — The Weeknd
 <!-- now-playing:end -->
 
 ### Selected work
