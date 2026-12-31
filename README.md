@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Last Christmas \(Techno Remix\)](https://open.spotify.com/track/08pdzCNoar1wupOBsBF7zZ)** — Gabriel Wittner, YRIQUE, Roman Messer
+> On the turntable: **[3 Haselnüsse - Sped Up](https://open.spotify.com/track/09TsDjarDPik5JdSJ9dxun)** — Jaques Raupé, Felix Harrer
 <!-- now-playing:end -->
 
 ### Selected work
