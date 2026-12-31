@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Dracula \(with JENNIE\)](https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM)** — Tame Impala, JENNIE
+> On the turntable: **[Housewife](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0)** — Tate McRae
 <!-- now-playing:end -->
 
 ### Selected work
