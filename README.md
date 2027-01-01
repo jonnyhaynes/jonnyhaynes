@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[The Days - NOTION Remix](https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8)** — Chrystal, NOTION
+> On the turntable: **[The 12 Days of Christmas](https://open.spotify.com/track/5f5wlkRHWhYxOdp1hOUsTb)** — Straight No Chaser
 <!-- now-playing:end -->
 
 ### Selected work
