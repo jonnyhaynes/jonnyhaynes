@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Life Is Sweeter](https://open.spotify.com/track/46CznmGbHRvRhTkvaN5rDB)** — Descendants – Cast, Disney
+> Last on the turntable: **[Perfect Revenge](https://open.spotify.com/track/60UNcOiHERCGTo9qsssH2K)** — Dara Reneé, Anthony Pyatt, Joshua Colley, Mars, Peder Lindell, Disney
 <!-- now-playing:end -->
 
 ### Selected work
