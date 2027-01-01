@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[Evil Like Me](https://open.spotify.com/track/0oe0UYSKAESBUR12I1ESXQ)** — Kristin Chenoweth, Dove Cameron, Disney
+> On the turntable: **[Love Ain't It](https://open.spotify.com/track/5Su3LLkadGIBGrRFLPI8Mg)** — Rita Ora, Kylie Cantrall, Brandy, Malia Baker, Disney
 <!-- now-playing:end -->
 
 ### Selected work
