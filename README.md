@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> On the turntable: **[The 12 Days of Christmas](https://open.spotify.com/track/5f5wlkRHWhYxOdp1hOUsTb)** — Straight No Chaser
+> On the turntable: **[Evil Like Me](https://open.spotify.com/track/0oe0UYSKAESBUR12I1ESXQ)** — Kristin Chenoweth, Dove Cameron, Disney
 <!-- now-playing:end -->
 
 ### Selected work
