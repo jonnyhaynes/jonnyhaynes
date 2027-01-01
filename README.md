@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Perfect Revenge](https://open.spotify.com/track/60UNcOiHERCGTo9qsssH2K)** — Dara Reneé, Anthony Pyatt, Joshua Colley, Mars, Peder Lindell, Disney
+> Last on the turntable: **[Shuffle of Love](https://open.spotify.com/track/62SyUoFhggr3qCOIc1Ifcg)** — Ruby Rose Turner, Disney
 <!-- now-playing:end -->
 
 ### Selected work
