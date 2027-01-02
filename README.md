@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Rollin' \(Air Raid Vehicle\)](https://open.spotify.com/track/3IV4swNduIRunHREK80owz)** — Limp Bizkit
+> Last on the turntable: **[No One Knows](https://open.spotify.com/track/6y20BV5L33R8YXM0YuI38N)** — Queens of the Stone Age
 <!-- now-playing:end -->
 
 ### Selected work
