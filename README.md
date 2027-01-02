@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[No One Knows](https://open.spotify.com/track/6y20BV5L33R8YXM0YuI38N)** — Queens of the Stone Age
+> On the turntable: **[Stockholm Syndrome](https://open.spotify.com/track/3ox5lIXRf4r977FsE7JfXs)** — Muse
 <!-- now-playing:end -->
 
 ### Selected work
