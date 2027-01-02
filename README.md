@@ -26,7 +26,7 @@ I build high-impact web and mobile products with a design-led eye — mostly at
 2006.
 
 <!-- now-playing:start -->
-> Last on the turntable: **[Shuffle of Love](https://open.spotify.com/track/62SyUoFhggr3qCOIc1Ifcg)** — Ruby Rose Turner, Disney
+> On the turntable: **[Another Brick in the Wall, Pt. 1, 2, 3 - Pink Floyd Cover](https://open.spotify.com/track/5fBI2YzuyOVF0nkYjIGjJv)** — Korn
 <!-- now-playing:end -->
 
 ### Selected work
